@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v265_delta",
+  "base_head": "f3f3e4b6daf9322a22193035e66cf4324aeb916b",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 483,
+      "sha256": "19fca1235ac94b1761da6aa39f789285f27412c374a7b1bc028333ffab6489ea"
+    },
+    {
+      "path": "candidate_audit.json",
+      "bytes": 8396,
+      "sha256": "36f1c375d98e9ac3a49d42e2cb7fedff6f6118ee36bc611d76422b958d6cdabd"
+    },
+    {
+      "path": "verification_delta.json",
+      "bytes": 1469,
+      "sha256": "5f4694872b2d154947d9f1b93e7deda76e0f8935856d71584a95e3b903ddcf46"
+    },
+    {
+      "path": "verification_report.md",
+      "bytes": 1432,
+      "sha256": "a3dc826358415818ba4925565151defce78479e95bcf8debfac9c418fa866cca"
+    },
+    {
+      "path": "progress_5000.json",
+      "bytes": 39274,
+      "sha256": "8a9b3778b8f42e5324eb55a69e728cdc8c43673ec88acf2d8dcb39d0ad422cb4"
+    }
+  ]
+}

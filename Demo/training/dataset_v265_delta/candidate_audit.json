@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-02",
+  "based_on_main_head": "f3f3e4b6daf9322a22193035e66cf4324aeb916b",
+  "review_scope": "Ten openly licensed Wikimedia Commons image candidates were checked against the accepted-image source manifest and visually inspected from original files or prior original-file review.",
+  "duplicate_check": {
+    "method": "64-bit pHash from 32x32 grayscale/DCT review script plus source page identity",
+    "duplicate_cutoff_hamming_lte": 6,
+    "exact_duplicate_hamming": 0,
+    "accepted_manifest_rows_checked": 2484
+  },
+  "summary": {
+    "candidates_screened": 10,
+    "accepted_new": 0,
+    "already_in_dataset": 7,
+    "excluded_for_labelability": 3
+  },
+  "candidates": [
+    {
+      "id": 1,
+      "title": "Ho Chi Minh City, Vietnam, Motorbike riders.jpg",
+      "pageid": 86056481,
+      "url": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City,_Vietnam,_Motorbike_riders.jpg",
+      "author": "Vyacheslav Argenberg",
+      "license": "CC BY 4.0",
+      "original": {
+        "width": 3984,
+        "height": 2656,
+        "bytes": 4391355,
+        "sha256": "c67dc5c1aa0bec52d4d26de68f3360cf4925220f308c8726b3174a039e2779f5",
+        "phash": "5df983e21a8af10b"
+      },
+      "disposition": "already_in_dataset",
+      "matching_accepted_path": "commons_vietnam/HCMC_commuter_motorbikes_traffic_manual_v208.png",
+      "minimum_parent_phash_hamming": 0,
+      "review": "Same source image already accepted; not counted twice."
+    },
+    {
+      "id": 2,
+      "title": "Ho Chi Minh City Motorbike.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_Motorbike.jpg",
+      "license": "CC BY 2.0",
+      "original": {
+        "width": 2667,
+        "height": 1961,
+        "bytes": 1536370,
+        "sha256": "21cecdccdd49cef5d28f9f1ee6dac72fa9a1ffe4e234befc7325066986d43ad1",
+        "phash": "e4ba746326878f51"
+      },
+      "disposition": "excluded_for_labelability",
+      "minimum_parent_phash_hamming": 20,
+      "review": "Dense intersection traffic with substantially overlapping motorcycles/riders; clean separate boxes are not consistently recoverable."
+    },
+    {
+      "id": 3,
+      "title": "Female motorcyclist wearing gloves, Phú Quốc, Vietnam.jpg",
+      "pageid": 12474431,
+      "url": "https://commons.wikimedia.org/wiki/File:Female_motorcyclist_wearing_gloves,_Ph%C3%BA_Qu%E1%BB%91c,_Vietnam.jpg",
+      "author": "Avenue",
+      "license": "CC BY-SA 3.0",
+      "original": {
+        "width": 4704,
+        "height": 2960,
+        "bytes": 3507161,
+        "sha256": "112db9aee06ab76af241587832a7d4af99f7ab35b9429d913c47c2375c4835af",
+        "phash": "a2cb95f8a6979087"
+      },
+      "disposition": "already_in_dataset",
+      "matching_accepted_path": "commons_vietnam/PhuQuoc_female_motorcyclist_gloves_manual_v235.png",
+      "minimum_parent_phash_hamming": 0,
+      "review": "Exact duplicate. Visual inspection shows a sun hat rather than a protective helmet; existing row is not duplicated."
+    },
+    {
+      "id": 4,
+      "title": "Ain-Shimura Ken Motorcycle taxi—Hồ Chí Minh … PB300740.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Ain-Shimura_Ken_Motorcycle_taxiーHồ_Chí_Minh_志村けんのアインをするバイクタクシー運転手_PB300740.jpg",
+      "author": "兵庫胡志明倶楽部",
+      "license": "CC BY-SA 3.0",
+      "original": {
+        "width": 1280,
+        "height": 960,
+        "bytes": 252027,
+        "sha256": "c4df966035d9e49263960dbaab948145cc16323f92175a64ae257a56e0cf1a60",
+        "phash": "d86af05a1f1ac64d"
+      },
+      "disposition": "excluded_for_labelability",
+      "minimum_parent_phash_hamming": 18,
+      "review": "Person is standing/posing next to motorcycle taxi; no seated/driving rider to annotate."
+    },
+    {
+      "id": 5,
+      "title": "Mother Child Motorbike Vietnam.jpg",
+      "pageid": 530295,
+      "url": "https://commons.wikimedia.org/wiki/File:Mother_Child_Motorbike_Vietnam.jpg",
+      "author": "Roderick Divilbiss (Commons notes uploader as assumed author)",
+      "license": "CC BY-SA 2.5",
+      "original": {
+        "width": 2496,
+        "height": 1664,
+        "bytes": 2597206,
+        "sha256": "3aff9104c5bb9602b1e949525a7d26edcbb4e550c37de3419a11a7b866667c04",
+        "phash": "704b9ef443163a5b"
+      },
+      "disposition": "already_in_dataset",
+      "matching_accepted_path": "commons_vietnam/HCMC_mother_child_motorbike_manual_v210.png",
+      "minimum_parent_phash_hamming": 0,
+      "review": "Exact duplicate of accepted source; not counted twice."
+    },
+    {
+      "id": 6,
+      "title": "Bác xe ôm chở khách.jpg",
+      "pageid": 20900076,
+      "url": "https://commons.wikimedia.org/wiki/File:B%C3%A1c_xe_%C3%B4m_ch%E1%BB%9F_kh%C3%A1ch.jpg",
+      "author": "Bảo Trí Nguyễn",
+      "license": "CC BY 2.0",
+      "original": {
+        "width": 1500,
+        "height": 998,
+        "bytes": 673893,
+        "sha256": "5a84476daae091ddca873d86b0c1182e357957d6dbe3bb3d96bcb6a2a4755fed",
+        "phash": "8d0e94927d9cd26b"
+      },
+      "disposition": "already_in_dataset",
+      "matching_accepted_path": "commons_vietnam/Vietnam_xe_om_carrying_unhelmeted_passenger_manual_v252.png",
+      "minimum_parent_phash_hamming": 0,
+      "review": "Exact duplicate. Original shows seated driver and pillion; contextual source identifies Saigon. Parent validation image remains counted once."
+    },
+    {
+      "id": 7,
+      "title": "Hanoi Vietnam Waiting-at-the-red-lights-02.jpg",
+      "pageid": 37247783,
+      "url": "https://commons.wikimedia.org/wiki/File:Hanoi_Vietnam_Waiting-at-the-red-lights-02.jpg",
+      "author": "CEphoto, Uwe Aranas",
+      "license": "CC BY-SA 3.0",
+      "original": {
+        "width": 3418,
+        "height": 2279,
+        "bytes": 4711684,
+        "sha256": "4ce90fa35053fe896c01d8cc8856d0ca2748ff2a1add59391484d8122c233f93",
+        "phash": "ec4764ccf24aca55"
+      },
+      "disposition": "already_in_dataset",
+      "matching_accepted_path": "commons_vietnam/Hanoi_waiting_red_light_father_son_manual_v224.png",
+      "minimum_parent_phash_hamming": 0,
+      "review": "Exact duplicate of accepted parent source; not counted twice."
+    },
+    {
+      "id": 8,
+      "title": "Motorbike in Hanoi.jpg",
+      "pageid": 5627569,
+      "url": "https://commons.wikimedia.org/wiki/File:Motorbike_in_Hanoi.jpg",
+      "author": "dielis (Flickr source; Commons upload by Paris 16)",
+      "license": "CC BY 2.0",
+      "original": {
+        "width": 800,
+        "height": 504,
+        "bytes": 440949,
+        "sha256": "5e305af6266ca5d829561f7f9b9b2d834d9b52255084b6638ab5611c57a37681",
+        "phash": "eff0a1c9d8139835"
+      },
+      "disposition": "already_in_dataset",
+      "matching_accepted_path": "commons_vietnam/Hanoi_boulevard_stopped_women_commuters_manual_v257.png",
+      "minimum_parent_phash_hamming": 0,
+      "review": "Exact duplicate of accepted parent source; not counted twice."
+    },
+    {
+      "id": 9,
+      "title": "Vietnam, Hanoi, Motorradfahrerin.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Vietnam,_Hanoi,_Motorradfahrerin.jpg",
+      "author": "Wolkenkratzer",
+      "license": "CC BY-SA 4.0",
+      "original": {
+        "width": 5184,
+        "height": 2920,
+        "bytes": 5594157,
+        "sha256": "dc8b4540e4067816faf5eeceb8cee002bdab074d102c6aeb60228c893a4bec42",
+        "phash": "e1ece92e411a1aed"
+      },
+      "disposition": "excluded_for_labelability",
+      "minimum_parent_phash_hamming": 20,
+      "review": "Close rear crop of a helmeted head at roadside; no motorcycle visible for separate vehicle and rider boxes."
+    },
+    {
+      "id": 10,
+      "title": "Hanoi traffic (3694362965).jpg",
+      "pageid": 24311730,
+      "url": "https://commons.wikimedia.org/wiki/File:Hanoi_traffic_(3694362965).jpg",
+      "license": "CC BY-SA 2.0",
+      "original": {
+        "width": 1600,
+        "height": 1067,
+        "bytes": 587729,
+        "sha256": "eb657658b209800267fd0a2befd6ae83c86f387f13f9ea273da097cedfc0e1aa",
+        "phash": "5261e72dda38c6b1"
+      },
+      "disposition": "already_in_dataset",
+      "matching_accepted_path": "commons_vietnam/Hanoi_urban_traffic_commuters_manual_v233.png",
+      "minimum_parent_phash_hamming": 0,
+      "review": "Exact duplicate of accepted parent source; not counted twice."
+    }
+  ]
+}

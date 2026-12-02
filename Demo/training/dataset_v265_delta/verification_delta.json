@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v265_delta",
+  "verification_date": "2026-12-02",
+  "base_head": "f3f3e4b6daf9322a22193035e66cf4324aeb916b",
+  "accepted_clean_images_before": 1322,
+  "accepted_clean_images_added": 0,
+  "accepted_clean_images_after": 1322,
+  "pending_review_images": 25,
+  "pending_counted_toward_goal": false,
+  "goal_images": 5000,
+  "remaining_to_goal": 3678,
+  "split_counts_after": {
+    "train": 1023,
+    "validation": 231,
+    "test_locked": 68
+  },
+  "new_batch_class_box_counts": {
+    "0": 0,
+    "1": 0,
+    "2": 0
+  },
+  "test_split_ids_changed": false,
+  "candidate_review": {
+    "screened": 10,
+    "accepted_new": 0,
+    "exact_source_or_phash_duplicates_already_accepted": 7,
+    "excluded_for_labelability": 3,
+    "duplicate_threshold_hamming_lte": 6
+  },
+  "source_split_leakage_check": "No rows or split assignments changed. Seven exact duplicates correspond to accepted paths listed in candidate_audit.json; three nonduplicates were excluded.",
+  "visual_review": "Original files or prior original-file review were used. No new candidate met the admission bar.",
+  "license_attribution": "Commons creator/license metadata is retained in the candidate audit; no source was ingested in this delta.",
+  "label_geometry_check": "No labels were created or changed.",
+  "class_box_total_reconciliation": "Historical aggregate totals remain unresolved; carried forward without recalculation.",
+  "access_blocker": null
+}
