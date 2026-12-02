@@ -1,0 +1,41 @@
+[
+  {
+    "id": "commons_vietnam/commons_180962079_e36.jpg",
+    "file_name": "commons_180962079_e36.jpg",
+    "split": "val",
+    "image": "val/images/commons_180962079_e36.jpg",
+    "label": "val/labels/commons_180962079_e36.txt",
+    "width": 1280,
+    "height": 960,
+    "sha256": "334f1083978ff9cc467e640913cc8d6e08a4e127b3fde488dfe4e8e3e4fc86d7",
+    "label_sha256": "829393f5a42bb5379c36b2b0ea1d3254874100f6fa70a219c721e36d435be603",
+    "phash": "a9ae4b7d348a6455",
+    "source": "wikimedia_commons",
+    "source_pageid": 180962079,
+    "source_title": "File:Vân Anh Iced Tea by night 30-12-2025 E36.jpg",
+    "author": "Kennyhoang29863",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "source_url": "https://commons.wikimedia.org/wiki/File:V%C3%A2n_Anh_Iced_Tea_by_night_30-12-2025_E36.jpg",
+    "source_original_sha256": "233360ebdaaa2b3d54a93bc39029b199bee078b2b6faa137909b4e1721c513d7",
+    "source_original_dimensions": [4080, 3060],
+    "source_original_bytes": 3179645,
+    "country": "VN",
+    "group": "commons_series_kennyhoang29863_van_anh_tu_mo_2025-12-30",
+    "review_status": "accepted_clean",
+    "review_method": "manual_visual_review",
+    "annotations_count": 3,
+    "labels": [
+      [0, 0.11093750, 0.57604167, 0.12187500, 0.23958333],
+      [1, 0.10468750, 0.50677083, 0.12656250, 0.33020833],
+      [0, 0.66328125, 0.58802083, 0.27343750, 0.29895833]
+    ],
+    "review_evidence": "review_evidence/commons_180962079_overlay.jpg",
+    "review_evidence_sha256": "1451d969d1ec2898a2a00cbeda4c00e62cd1576d5462b47ae62a2adcee3c33ee",
+    "reason": "Night street scene on Tú Mỡ Street, Hanoi. Boxed the seated helmeted rider and that rider's motorcycle separately, plus one parked motorcycle. The red-jacketed person on a stool is a pedestrian and excluded. Distant traffic is blurred below reliable class and box resolution, so it is not labeled. Full-frame box overlay was visually checked.",
+    "location_evidence": "Commons categories identify Tú Mỡ Street, Hanoi; Motorcycles in Vietnam; Night in Vietnam; and 2025 in Hanoi; visible scene is consistent with Hanoi.",
+    "modifications": "Downscaled from 4080x3060 to 1280x960 and recompressed as JPEG quality 90; no crop or perspective change; three boxes added.",
+    "derivative_license": "CC BY-SA 4.0",
+    "attribution_record": "ATTRIBUTION.md"
+  }
+]

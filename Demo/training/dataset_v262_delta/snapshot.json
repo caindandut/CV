@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v262_delta",
+  "kind": "incremental_overlay",
+  "parent_snapshot": "dataset_v261",
+  "parent_commit": "63b31bf4b6d85c8b74c6dd416eba5c4eb7a65a9a",
+  "created_as_of": "2026-12-02",
+  "accepted_images_added": 1,
+  "pending_images_carried_forward": 25,
+  "locked_test_images_carried_forward": 68,
+  "contents": [
+    "val/images/commons_180962079_e36.jpg",
+    "val/labels/commons_180962079_e36.txt",
+    "review_evidence/commons_180962079_overlay.jpg",
+    "manifest_delta.json",
+    "source_metadata/commons_180962079.json",
+    "ATTRIBUTION.md",
+    "statistics_delta.json",
+    "verification_delta.json"
+  ],
+  "apply": "Overlay these files onto the exact parent snapshot commit; do not use as a standalone full dataset.",
+  "test_split_modified": false
+}

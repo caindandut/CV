@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v262_delta",
+  "parent_snapshot": "dataset_v261",
+  "parent_commit": "63b31bf4b6d85c8b74c6dd416eba5c4eb7a65a9a",
+  "review_report": "../cloud_handoff/review_session_2026-12-02_v262.md",
+  "as_of": "2026-12-02",
+  "accepted_clean_images_added": 1,
+  "accepted_clean_images_after": 1323,
+  "pending_review_images_after": 25,
+  "remaining_to_goal": 3677,
+  "split_counts_after": {
+    "train": 1023,
+    "validation": 232,
+    "test_locked": 68
+  },
+  "test_split_unchanged": true,
+  "pending_counts_toward_goal": false,
+  "artifact_checks": {
+    "image_sha256": "334f1083978ff9cc467e640913cc8d6e08a4e127b3fde488dfe4e8e3e4fc86d7",
+    "image_dimensions": [1280, 960],
+    "label_sha256": "829393f5a42bb5379c36b2b0ea1d3254874100f6fa70a219c721e36d435be603",
+    "overlay_sha256": "1451d969d1ec2898a2a00cbeda4c00e62cd1576d5462b47ae62a2adcee3c33ee",
+    "class_ids_valid": [0, 1],
+    "box_count": 3,
+    "normalized_box_coordinates_valid": true,
+    "full_frame_overlay_visually_reviewed": true
+  },
+  "duplicate_screening": {
+    "parent_manifest_rows_checked": 2483,
+    "matching_source_title_or_series_group": false,
+    "candidate_phash": "a9ae4b7d348a6455",
+    "nearest_parent_phash_hamming_distance": 18
+  },
+  "new_box_counts": {
+    "0": 2,
+    "1": 1,
+    "2": 0
+  },
+  "parent_aggregate_box_totals": "unresolved; no reconciliation performed"
+}

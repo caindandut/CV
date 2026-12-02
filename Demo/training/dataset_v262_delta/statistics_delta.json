@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v262_delta",
+  "parent_snapshot": "dataset_v261",
+  "parent_commit": "63b31bf4b6d85c8b74c6dd416eba5c4eb7a65a9a",
+  "as_of": "2026-12-02",
+  "accepted_clean_images_added": 1,
+  "accepted_clean_images_after": 1323,
+  "pending_review_images_after": 25,
+  "remaining_to_goal_after": 3677,
+  "accepted_split_counts_after": {
+    "train": 1023,
+    "validation": 232,
+    "test_locked": 68
+  },
+  "test_split_unchanged": true,
+  "new_batch_class_box_counts": {
+    "0": 2,
+    "1": 1,
+    "2": 0
+  },
+  "parent_aggregate_class_box_counts": {
+    "status": "unresolved; retained as historical values, not recalculated",
+    "values": {
+      "0": 2531,
+      "1": 1529,
+      "2": 658
+    }
+  },
+  "pending_counts_toward_goal": false
+}

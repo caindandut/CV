@@ -1,0 +1,30 @@
+{
+  "pageid": 180962079,
+  "title": "File:Vân Anh Iced Tea by night 30-12-2025 E36.jpg",
+  "artist": "Kennyhoang29863",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "description": "Vân Anh Iced Tea at night",
+  "date_original": "2025-12-30 22:34:22",
+  "original_dimensions": [
+    4080,
+    3060
+  ],
+  "original_bytes": 3179645,
+  "original_url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/V%C3%A2n_Anh_Iced_Tea_by_night_30-12-2025_E36.jpg",
+  "source_page_url": "https://commons.wikimedia.org/wiki/File:V%C3%A2n_Anh_Iced_Tea_by_night_30-12-2025_E36.jpg",
+  "original_sha256": "233360ebdaaa2b3d54a93bc39029b199bee078b2b6faa137909b4e1721c513d7",
+  "dataset_derivative": {
+    "path": "val/images/commons_180962079_e36.jpg",
+    "dimensions": [
+      1280,
+      960
+    ],
+    "sha256": "334f1083978ff9cc467e640913cc8d6e08a4e127b3fde488dfe4e8e3e4fc86d7",
+    "bytes": 263910,
+    "modifications": "Original 4080x3060 JPEG downscaled to 1280x960 and recompressed as JPEG quality 90; no crop, perspective change, or other pixel edits. New boxes were drawn manually."
+  },
+  "location_evidence": "Commons categories include Tú Mỡ Street, Hanoi; Motorcycles in Vietnam; Night in Vietnam; 2025 in Hanoi. The visible street scene matches a Hanoi setting.",
+  "license_basis": "Wikimedia Commons file-page extmetadata retrieved on 2026-12-02; page records CC BY-SA 4.0 and source author.",
+  "attribution": "Kennyhoang29863, File:Vân Anh Iced Tea by night 30-12-2025 E36.jpg, Wikimedia Commons, CC BY-SA 4.0. Changes: downscaled/recompressed and manually annotated."
+}
