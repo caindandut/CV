@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v266_delta",
+  "base_head": "51dbf2237dce5982fa02e00ecdd3612601240d5e",
+  "hash_algorithm": "SHA-256",
+  "files": [
+    {
+      "name": "README.md",
+      "bytes": 482,
+      "sha256": "a5f644ec9ec452e01498ded592d5533e1c98a3a8bc6ea9e11a11db0ce1c4ea52"
+    },
+    {
+      "name": "ATTRIBUTION.md",
+      "bytes": 486,
+      "sha256": "83e0ee45399fde6bcdc12ce34dc3b0dbb90f70e6a2621284ecd0708ff67f984f"
+    },
+    {
+      "name": "candidate_audit.json",
+      "bytes": 4427,
+      "sha256": "4b56ede8afcf8f56b44cb58cedca60be6df7c8e441b39b1bf470048015504b5d"
+    },
+    {
+      "name": "manifest_delta.json",
+      "bytes": 272,
+      "sha256": "713d873c22ff00d8547b56e9a6865a5a59f9a5e20bbef48342bf15b64ae3e7e0"
+    },
+    {
+      "name": "verification_delta.json",
+      "bytes": 1387,
+      "sha256": "2775e483a31512d271f069d825561fdfda54d5eaba490d9f83b8cc02741113f7"
+    },
+    {
+      "name": "verification_report.md",
+      "bytes": 2008,
+      "sha256": "74ef731559370d88ca4d2363fdcfc46969dd75627a32fa1984b9a17871147366"
+    },
+    {
+      "name": "snapshot.json",
+      "bytes": 538,
+      "sha256": "fc2c549434798275d7aa44122e8945186fdef7efd034153ce574e92ab73a2551"
+    },
+    {
+      "name": "progress_5000.json",
+      "bytes": 39933,
+      "sha256": "e58420f2fd613cf0a9bb9e0e781d5a15dc1359c272cb0d23a98b01129fd1d4c0"
+    }
+  ]
+}

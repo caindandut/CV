@@ -5,7 +5,7 @@
   "accepted_clean_images": 1322,
   "remaining_to_goal": 3678,
   "pending_review_images": 25,
-  "snapshot": "dataset_v265_delta (review-only audit over dataset_v264_delta at f3f3e4b6daf9322a22193035e66cf4324aeb916b)",
+  "snapshot": "dataset_v266_delta (review-only over main 51dbf2237dce5982fa02e00ecdd3612601240d5e)",
   "accepted_split_counts": {
     "train": 1023,
     "validation": 231,
@@ -25,7 +25,7 @@
   "original_dataset_unchanged": true,
   "test_split_locked": true,
   "pending_counts_toward_goal": false,
-  "verification_report": "../dataset_v265_delta/verification_delta.json",
+  "verification_report": "../dataset_v266_delta/verification_delta.json",
   "notes": [
     "Counts are individually reviewed images, not boxes; duplicate and pending rows do not count.",
     "dataset_v203 audited all 1,492 pending DataSet2 items: 335 unique canonical frames accepted (279 train, 56 val), 1,132 redundant variants excluded, 25 items held pending in group_0000 to maintain test lock.",
@@ -97,17 +97,18 @@
     "dataset_v264_delta adds one individually reviewed Vietnam Commons image with explicit CC BY 3.0 license to train (2 motorcycle, 3 helmeted seated rider boxes). It preserves all 25 pending items and the locked 68-image test split. Four Commons candidates were visually reviewed; one accepted, three excluded. See review_session_2026-12-02_v264.md and dataset_v264_delta/verification_delta.json.",
     "Integrity follow-up: corrected JSON newline serialization in the v264 artifact manifest and snapshot, then revalidated JSON, file hashes, dimensions, and YOLO bounds. No image count or split changed.",
     "dataset_v265_delta screened 10 Commons candidates: 7 exact duplicates already accepted and 3 excluded for insufficient labelability. Added 0 images/labels; 1,322 accepted, 25 pending, 3,678 remaining; test locked at 68. See review_session_2026-12-02_v265.md and dataset_v265_delta/verification_delta.json.",
-    "Integrity follow-up: independent checksum verification found that v265 manifest values still needed correction; checksums are now regenerated with Python hashlib from exact stored UTF-8 file contents. Dataset files, labels, counts, and splits remain unchanged."
+    "Integrity follow-up: independent checksum verification found that v265 manifest values still needed correction; checksums are now regenerated with Python hashlib from exact stored UTF-8 file contents. Dataset files, labels, counts, and splits remain unchanged.",
+    "dataset_v266_delta screened seven additional Commons candidates. Four were previously reviewed source identities/accepted images and three were excluded for poor labelability; no new image or label was added. Accepted total stays at 1,322, pending at 25, train 1,023, validation 231, locked test 68. See review_session_2026-12-02_v266.md and dataset_v266_delta/verification_report.md."
   ],
   "latest_review_session": {
-    "report": "review_session_2026-12-02_v265.md",
-    "based_on_main_head": "f3f3e4b6daf9322a22193035e66cf4324aeb916b",
-    "snapshot": "dataset_v265_delta (parent dataset_v264_delta)",
+    "report": "review_session_2026-12-02_v266.md",
+    "based_on_main_head": "51dbf2237dce5982fa02e00ecdd3612601240d5e",
+    "snapshot": "dataset_v266_delta (review-only; no image/label additions)",
     "new_accepted_images": 0,
-    "newly_reviewed_external_candidates": 10,
+    "newly_reviewed_external_candidates": 7,
     "external_candidate_dispositions": {
       "accepted": 0,
-      "already_in_dataset": 7,
+      "already_reviewed_or_duplicate": 4,
       "excluded_for_labelability": 3
     },
     "corrected_existing_annotations": 0,

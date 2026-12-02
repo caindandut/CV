@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v266_delta",
+  "base_head": "51dbf2237dce5982fa02e00ecdd3612601240d5e",
+  "accepted_images_added": 0,
+  "pending_images_added": 0,
+  "excluded_candidates": 3,
+  "already_reviewed_or_duplicate_candidates": 4,
+  "items": []
+}

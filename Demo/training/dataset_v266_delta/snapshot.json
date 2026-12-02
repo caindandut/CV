@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v266_delta",
+  "created_date": "2026-12-02",
+  "parent_main_head": "51dbf2237dce5982fa02e00ecdd3612601240d5e",
+  "accepted_clean_images": 1322,
+  "pending_review_images": 25,
+  "goal_images": 5000,
+  "remaining_to_goal": 3678,
+  "train": 1023,
+  "validation": 231,
+  "locked_test": 68,
+  "newly_accepted": 0,
+  "test_ids_preserved": true,
+  "artifact_manifest": "artifact_manifest.json",
+  "verification_report": "verification_report.md",
+  "verification_data": "verification_delta.json"
+}

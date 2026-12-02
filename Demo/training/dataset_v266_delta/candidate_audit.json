@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-02",
+  "based_on_main_head": "51dbf2237dce5982fa02e00ecdd3612601240d5e",
+  "review_scope": "Seven Wikimedia Commons image candidates were checked against source identities and the accepted-source review history, then visually inspected from the available original files/contact sheet.",
+  "duplicate_check": {
+    "method": "Commons page ID/source identity plus 64-bit grayscale 32x32 DCT pHash; duplicate cutoff Hamming <= 6",
+    "accepted_manifest_records_checked": 2484,
+    "source_identity_takes_precedence_over_perceptual_hash": true,
+    "exact_duplicate_hamming": 0
+  },
+  "summary": {
+    "candidates_screened": 7,
+    "accepted_new": 0,
+    "already_reviewed_or_duplicate": 4,
+    "excluded_for_labelability": 3
+  },
+  "candidates": [
+    {
+      "title": "Family on motorbike HCMC.jpg",
+      "page_id": 530296,
+      "url": "https://commons.wikimedia.org/wiki/File:Family_on_motorbike_HCMC.jpg",
+      "author": "Roderick Divilbiss (named in Commons description; Commons author field states Rdivilbiss is assumed)",
+      "license": "CC BY-SA 2.5",
+      "source_sha1": "fc892452b44f5764ce9dae41e3a6cd1a1e085db7",
+      "source_sha256": "6ac5b97c5fca6514c60c4f6affda535f8bd9ae5af5a934c160051844810410da",
+      "source_phash": "6575ca48b6b68837",
+      "minimum_parent_phash_hamming_full_original": 18,
+      "prior_source_identity": "The exact Commons page ID is already recorded in Demo/training/record_external_batch42.py and in the earlier acquisition/source review.",
+      "disposition": "already_reviewed_source_do_not_add_again",
+      "review": "Full 1381x1013 image and an annotation overlay were visually inspected. It is labelable, but this pass adds no count because the exact source was already reviewed in the acquisition ledger; its inclusion in the latest 1,322 clean-image tally was not reconciled here."
+    },
+    {
+      "title": "Vietnamese family in Saigon, January 1967.jpg",
+      "page_id": null,
+      "disposition": "excluded_for_labelability",
+      "review": "Low-resolution frame with heavily overlapping riders and vehicle boundaries; clean separate boxes are not recoverable."
+    },
+    {
+      "title": "Man on Motorbike - Lang Son - Vietnam (48142923111).jpg",
+      "page_id": 80522817,
+      "url": "https://commons.wikimedia.org/wiki/File:Man_on_Motorbike_-_Lang_Son_-_Vietnam_(48142923111).jpg",
+      "disposition": "already_in_dataset_exact_duplicate",
+      "matching_accepted_path": "commons_vietnam/LangSon_man_sitting_on_motorbike_manual_v222.png",
+      "minimum_parent_phash_hamming": 0,
+      "review": "Exact source/perceptual duplicate; not counted again."
+    },
+    {
+      "title": "Vietnam 08 - 01 - taking the motos (3166745807).jpg",
+      "page_id": 23467070,
+      "url": "https://commons.wikimedia.org/wiki/File:Vietnam_08_-_01_-_taking_the_motos_(3166745807).jpg",
+      "disposition": "already_in_dataset_exact_duplicate",
+      "matching_accepted_path": "commons_vietnam/Hanoi_HangBong_moto_pillion_manual_v207.png",
+      "minimum_parent_phash_hamming": 0,
+      "review": "Exact source/perceptual duplicate; not counted again."
+    },
+    {
+      "title": "Vietnam 08 - 03 - taking the motos (3166779463).jpg",
+      "page_id": 23467064,
+      "url": "https://commons.wikimedia.org/wiki/File:Vietnam_08_-_03_-_taking_the_motos_(3166779463).jpg",
+      "disposition": "already_in_dataset_exact_duplicate",
+      "matching_accepted_path": "commons_vietnam/Hanoi_mototaxi_traffic_commuters_manual_v248.png",
+      "minimum_parent_phash_hamming": 0,
+      "review": "Exact source/perceptual duplicate; not counted again."
+    },
+    {
+      "title": "Sleeping man on his moped Vietnam.jpg",
+      "page_id": null,
+      "disposition": "excluded_for_labelability",
+      "review": "The person is lying/reclining on the moped, not seated or driving as a rider; exclude the person and do not add the image in this pass."
+    },
+    {
+      "title": "Saigon 1301-0083.jpg",
+      "page_id": null,
+      "disposition": "excluded_for_labelability",
+      "review": "The person is lying across a parked scooter, not seated or driving as a rider; exclude the person and do not add the image in this pass."
+    }
+  ],
+  "accepted_file_page_id": null,
+  "test_split_unchanged": true,
+  "class_box_total_reconciliation": "Historical cumulative values retained from the parent progress record; not recalculated."
+}

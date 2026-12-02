@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v266_delta",
+  "verification_date": "2026-12-02",
+  "base_head": "51dbf2237dce5982fa02e00ecdd3612601240d5e",
+  "accepted_clean_images_before": 1322,
+  "accepted_clean_images_added": 0,
+  "accepted_clean_images_after": 1322,
+  "pending_review_images": 25,
+  "pending_counted_toward_goal": false,
+  "goal_images": 5000,
+  "remaining_to_goal": 3678,
+  "split_counts_after": {
+    "train": 1023,
+    "validation": 231,
+    "test_locked": 68
+  },
+  "new_batch_class_box_counts": {
+    "0": 0,
+    "1": 0,
+    "2": 0
+  },
+  "test_split_ids_changed": false,
+  "source_split_leakage_check": "No new source entered any split. Source identities matched against the parent review history; four candidates were previously reviewed or duplicate sources. The locked test IDs remain unchanged.",
+  "label_geometry_check": "No labels changed or were added.",
+  "visual_review": "Seven candidates were visually screened. One exact source already had a prior acceptance review, three are exact duplicates of accepted items, and three do not support clean rider/vehicle labeling.",
+  "license": "No new image or derivative was added. Prior source attribution/license metadata remains in the existing audit records.",
+  "class_box_total_counts": "Historical aggregate totals carried from parent progress without reconciliation; this delta adds zero boxes."
+}
