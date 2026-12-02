@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v264_delta",
+  "verification_date": "2026-12-02",
+  "base_head": "c6afa2412671ecbed7bf917871d35d49c79e29bc",
+  "accepted_clean_images_before": 1321,
+  "accepted_clean_images_added": 1,
+  "accepted_clean_images_after": 1322,
+  "pending_review_images": 25,
+  "pending_counted_toward_goal": false,
+  "goal_images": 5000,
+  "remaining_to_goal": 3678,
+  "split_counts_after": {
+    "train": 1023,
+    "validation": 231,
+    "test_locked": 68
+  },
+  "new_batch_class_box_counts": {
+    "0": 2,
+    "1": 3,
+    "2": 0
+  },
+  "test_split_ids_changed": false,
+  "source_split_leakage_check": "No overlap: accepted Commons page ID 75820233 is absent from parent image source rows; pHash minimum Hamming distance to 2,484 parent hashes is 18, above duplicate cutoff 6.",
+  "label_geometry_check": "Five YOLO boxes parsed; normalized coordinates and all box edges are within [0,1].",
+  "visual_review": "Manual inspection of full image, crops, and annotation overlay. The cargo motorcycle and seated green-helmet rider are clear. The left scooter and two helmeted seated riders have separate boxes; the farther-left clipped figure is excluded as ambiguous. Pedestrians excluded.",
+  "license": "CC BY 3.0; attribution and derivative changes recorded.",
+  "class_box_total_counts": "Historical aggregate totals carried from parent progress without reconciliation; new-batch counts above are verified from this delta."
+}

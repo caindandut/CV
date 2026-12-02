@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v264_delta",
+  "base_head": "c6afa2412671ecbed7bf917871d35d49c79e29bc",
+  "files": [
+    {
+      "path": "ATTRIBUTION.md",
+      "bytes": 392,
+      "sha256": "2dd68b93620a459c7b94ac4234c94da5544a438bfa2d8e15ba4bd34f51e75281"
+    },
+    {
+      "path": "README.md",
+      "bytes": 616,
+      "sha256": "4edb010ecea8f76bf6f6990448d3df2af24063f66753fc7b1e77c683aaf95166"
+    },
+    {
+      "path": "candidate_audit.json",
+      "bytes": 1868,
+      "sha256": "e47d98968f8e0d47b743bdebd4a2afad453c7d8b1453d1900a7249cb21d1de1b"
+    },
+    {
+      "path": "manifest_delta.json",
+      "bytes": 838,
+      "sha256": "c8ad2149401663227d4ee41be474e0da1707aa350b819129bda3c9e7f23ab8e5"
+    },
+    {
+      "path": "progress_5000.json",
+      "bytes": 38857,
+      "sha256": "7eabd77137c3ce2e9e54713b3262d7fc36dc13757aed8973e289e7a111fe6b55"
+    },
+    {
+      "path": "review_evidence/candidate_contact_sheet.jpg",
+      "bytes": 298218,
+      "sha256": "bf7455998835c140cb3fd8583a87a6485e23c4515ef2ba4ffbea1524fecdb4f1"
+    },
+    {
+      "path": "review_evidence/overlay_v264.jpg",
+      "bytes": 369930,
+      "sha256": "338211e2263ed39648512767e317106dd0b2a7a1ea3ef2499652ce24e02415f7"
+    },
+    {
+      "path": "review_session_2026-12-02_v264.md",
+      "bytes": 986,
+      "sha256": "8856657bf2bcc5913883bb1c3ab287ffe5d88a89fbb5c5b4aa65ebfc1bf3b081"
+    },
+    {
+      "path": "source_metadata/commons_75820233.json",
+      "bytes": 1272,
+      "sha256": "991df77cf469289f049a4b5d3a40734cb3c6b62f2aa5193577b291b9b0d8b52e"
+    },
+    {
+      "path": "source_originals/commons_75820233.jpg",
+      "bytes": 982772,
+      "sha256": "10cb79db49ec2c8b0297e1090d1a9dcb5ffde822807e4f4c96f2d7cd4f9c4507"
+    },
+    {
+      "path": "train/images/commons_vietnam__motorbike_in_hcmc_manual_v264.jpg",
+      "bytes": 331161,
+      "sha256": "0fc24f57833363765a025d40755eac8e9242559df55d394b4276f05716efd617"
+    },
+    {
+      "path": "train/labels/commons_vietnam__motorbike_in_hcmc_manual_v264.txt",
+      "bytes": 250,
+      "sha256": "5db5a6e658a6074173542aa42b66f1ab796f8ef120759858a92c8c8201692b57"
+    },
+    {
+      "path": "verification_delta.json",
+      "bytes": 1455,
+      "sha256": "b5255fdf9e0ccef0cea25dc73b4f4d58edb841413b96210036c382d59a66632d"
+    },
+    {
+      "path": "verification_report.md",
+      "bytes": 2271,
+      "sha256": "42c807aecadd92ff71d207bf35c491fff0ba6a37851238b5674ad70366925b52"
+    }
+  ]
+}\n

@@ -1,0 +1,41 @@
+{
+  "review_date": "2026-12-02",
+  "based_on_main_head": "c6afa2412671ecbed7bf917871d35d49c79e29bc",
+  "source_id_check": "Wikimedia page id 75820233 absent from the parent source manifest rows reviewed.",
+  "perceptual_hash_method": "Same 32x32 grayscale DCT pHash implementation recorded in the v261 builder; 64-bit median-threshold hash, excluding DC coefficient for median.",
+  "duplicate_cutoff_hamming_distance": 6,
+  "parent_hash_records_compared": 2484,
+  "candidate_results": [
+    {
+      "page_id": 40539018,
+      "title": "Vietnam (3998449040).jpg",
+      "pHash_min_hamming_distance": 20,
+      "result": "exclude",
+      "reason": "Crowded intersection with overlapping objects; individual boundaries are not clean."
+    },
+    {
+      "page_id": 75820233,
+      "title": "Motorbike In Hcmc (239273231).jpeg",
+      "pHash_min_hamming_distance": 18,
+      "result": "accept",
+      "reason": "HCMC scene; foreground cargo motorcycle and seated green-helmet rider are clear; left scooter and two helmeted seated riders labeled separately. The farther-left clipped figure is excluded as ambiguous."
+    },
+    {
+      "page_id": 131676313,
+      "title": "Motorbikes in Hanoi (22901065530).jpg",
+      "pHash_min_hamming_distance": 18,
+      "result": "exclude",
+      "reason": "Crowded overlapping row of parked motorcycles; boundaries are not clean."
+    },
+    {
+      "page_id": 142911168,
+      "title": "Motorbikes, everywhere (1346868566.jpg)",
+      "pHash_min_hamming_distance": 20,
+      "result": "exclude",
+      "reason": "Rotated/motion-blurred view; insufficient annotation clarity."
+    }
+  ],
+  "accepted_file_page_id": 75820233,
+  "test_split_unchanged": true,
+  "license_check": "Accepted image page and license were checked in Wikimedia Commons metadata; CC BY 3.0 attribution is recorded in source_metadata/commons_75820233.json."
+}

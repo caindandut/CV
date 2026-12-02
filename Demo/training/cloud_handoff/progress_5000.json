@@ -2,19 +2,19 @@
   "schema_version": 1,
   "as_of": "2026-12-02",
   "goal_images": 5000,
-  "accepted_clean_images": 1321,
-  "remaining_to_goal": 3679,
+  "accepted_clean_images": 1322,
+  "remaining_to_goal": 3678,
   "pending_review_images": 25,
-  "snapshot": "dataset_v263_delta (correction and duplicate exclusions over dataset_v262_delta at 7aba31bd83f803473ce3362c1b6ae301bd253d74)",
+  "snapshot": "dataset_v264_delta (one manually reviewed CC BY 3.0 Vietnam image added over dataset_v263 at c6afa2412671ecbed7bf917871d35d49c79e29bc)",
   "accepted_split_counts": {
-    "train": 1022,
+    "train": 1023,
     "validation": 231,
     "test_locked": 68
   },
-  "newly_accepted_this_batch": 0,
+  "newly_accepted_this_batch": 1,
   "new_batch_class_box_counts": {
-    "0": 0,
-    "1": 0,
+    "0": 2,
+    "1": 3,
     "2": 0
   },
   "total_class_box_counts": {
@@ -25,7 +25,7 @@
   "original_dataset_unchanged": true,
   "test_split_locked": true,
   "pending_counts_toward_goal": false,
-  "verification_report": "../dataset_v263_delta/verification_delta.json",
+  "verification_report": "../dataset_v264_delta/verification_delta.json",
   "notes": [
     "Counts are individually reviewed images, not boxes; duplicate and pending rows do not count.",
     "dataset_v203 audited all 1,492 pending DataSet2 items: 335 unique canonical frames accepted (279 train, 56 val), 1,132 redundant variants excluded, 25 items held pending in group_0000 to maintain test lock.",
@@ -93,7 +93,8 @@
     "dataset_v261 ingested 4 newly manually reviewed Vietnam motorcycle images from Wikimedia Commons with open licenses (CC BY-SA 4.0 / CC BY-SA 4.0 / CC BY-SA 3.0 / CC BY 4.0), adding 32 clean bounding boxes (18 Class 0, 14 Class 1, 0 Class 2): Hanoi Cau Go street women commuters on black scooter & parked bikes (RG72, train), Hanoi shaded street parked Air Blade & Super Dream, street commuters (RG72, train), Cho Lon Trang Tu street heavy cargo transport & commuters (Milei.vencel, val), and Nha Trang coastal boulevard multi-lane traffic commuters (Rayrayokocha, val). Zero leakage between splits, test split locked at 68 images. Total clean images reaches 1,322.",
     "2026-12-02 review session: no new image admitted; 3 Commons candidates screened (1 excluded, 2 deferred) and 1 existing v245 source skipped. See cloud_handoff/review_session_2026-12-02.md for the dated review and unresolved metadata reconciliation.",
     "dataset_v262_delta adds 1 individually visually reviewed, clean Vietnam Commons image to validation (2 class 0 motorcycle boxes, 1 class 1 helmeted seated rider box). It carries forward all 25 pending images and the locked 68-image test split unchanged. See review_session_2026-12-02_v262.md and dataset_v262_delta/verification_delta.json.",
-    "dataset_v263_delta adds 0 images, removes 2 exact-source duplicate rows (one train crop and one validation duplicate that leaked the same Commons source across splits), and corrects one existing class-1 rider label to class 2. Result: 1,321 accepted clean images, 25 pending, 3,679 remaining; train 1,022, validation 231, locked test 68. Historical aggregate box totals remain unresolved; documented v263 box delta is class 0:-3, class 1:-4, class 2:-1. See review_session_2026-12-02_v263.md and dataset_v263_delta/verification_delta.json."
+    "dataset_v263_delta adds 0 images, removes 2 exact-source duplicate rows (one train crop and one validation duplicate that leaked the same Commons source across splits), and corrects one existing class-1 rider label to class 2. Result: 1,321 accepted clean images, 25 pending, 3,679 remaining; train 1,022, validation 231, locked test 68. Historical aggregate box totals remain unresolved; documented v263 box delta is class 0:-3, class 1:-4, class 2:-1. See review_session_2026-12-02_v263.md and dataset_v263_delta/verification_delta.json.",
+    "dataset_v264_delta adds one individually reviewed Vietnam Commons image with explicit CC BY 3.0 license to train (2 motorcycle, 3 helmeted seated rider boxes). It preserves all 25 pending items and the locked 68-image test split. Four Commons candidates were visually reviewed; one accepted, three excluded. See review_session_2026-12-02_v264.md and dataset_v264_delta/verification_delta.json."
   ],
   "latest_review_session": {
     "report": "review_session_2026-12-02_v263.md",
@@ -129,5 +130,6 @@
     "test_split_unchanged": true,
     "class_box_total_reconciliation": "unresolved; historical parent totals retained without recalculation"
   },
-  "total_class_box_counts_status": "Historical unresolved values retained from parent; not recalculated in v262. See review report."
+  "total_class_box_counts_status": "Historical unresolved values retained from parent; not recalculated in v262. See review report.",
+  "class_box_total_reconciliation": "Historical cumulative totals carried from parent progress, not reconciled here; v264 delta is 2 class-0 and 3 class-1 boxes."
 }
