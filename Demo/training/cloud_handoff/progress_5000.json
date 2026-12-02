@@ -97,7 +97,7 @@
     "dataset_v264_delta adds one individually reviewed Vietnam Commons image with explicit CC BY 3.0 license to train (2 motorcycle, 3 helmeted seated rider boxes). It preserves all 25 pending items and the locked 68-image test split. Four Commons candidates were visually reviewed; one accepted, three excluded. See review_session_2026-12-02_v264.md and dataset_v264_delta/verification_delta.json.",
     "Integrity follow-up: corrected JSON newline serialization in the v264 artifact manifest and snapshot, then revalidated JSON, file hashes, dimensions, and YOLO bounds. No image count or split changed.",
     "dataset_v265_delta screened 10 Commons candidates: 7 exact duplicates already accepted and 3 excluded for insufficient labelability. Added 0 images/labels; 1,322 accepted, 25 pending, 3,678 remaining; test locked at 68. See review_session_2026-12-02_v265.md and dataset_v265_delta/verification_delta.json.",
-    "Integrity follow-up for dataset_v265_delta: regenerated the artifact manifest SHA-256 values with a corrected implementation and verified them against the standard SHA-256 test vector and stored UTF-8 file contents. Dataset files, labels, counts, and splits were not changed."
+    "Integrity follow-up: independent checksum verification found that v265 manifest values still needed correction; checksums are now regenerated with Python hashlib from exact stored UTF-8 file contents. Dataset files, labels, counts, and splits remain unchanged."
   ],
   "latest_review_session": {
     "report": "review_session_2026-12-02_v265.md",

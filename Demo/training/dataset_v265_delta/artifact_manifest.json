@@ -4,34 +4,34 @@
   "base_head": "f3f3e4b6daf9322a22193035e66cf4324aeb916b",
   "files": [
     {
-      "path": "README.md",
+      "name": "README.md",
       "bytes": 483,
       "sha256": "36a9eea43cb82b38b0c117f1dc8d87fe0214d0bbccb3196e61cf1bb92b6ab4cf"
     },
     {
-      "path": "candidate_audit.json",
+      "name": "candidate_audit.json",
       "bytes": 8396,
       "sha256": "6ffc7648deb65ad61889f5e725ef868fba44ee1fe240de515f42f5689986ef46"
     },
     {
-      "path": "verification_delta.json",
+      "name": "verification_delta.json",
       "bytes": 1469,
       "sha256": "590d092fb66566463f4b4d9f4b595c268dfa81d43c7146118c94589a4102eadb"
     },
     {
-      "path": "verification_report.md",
+      "name": "verification_report.md",
       "bytes": 1432,
       "sha256": "a58a5475d0f7628156a14faed5e3dd7fe06258a7f61e691e2f4e54de33306f2e"
     },
     {
-      "path": "progress_5000.json",
-      "bytes": 39557,
-      "sha256": "28bded11bf56c38c1dd1aafec5b3c88820c93f8fb703563f1c1c6488e728add4"
+      "name": "progress_5000.json",
+      "bytes": 39542,
+      "sha256": "f7fde3cc72dd0979f2ecfddfcd8d4f4da8fe56115e0ee0dd88c96894cf1d5c68"
     },
     {
-      "path": "integrity_followup.md",
-      "bytes": 548,
-      "sha256": "61040e33d73f863e52eaaa1042393fa7bb666adb0a60622e1180cfa7b2fbceb1"
+      "name": "integrity_followup.md",
+      "bytes": 552,
+      "sha256": "e5edc6addc784687e1719bd50dd03a0891bcd4838ad703488f37ae95f884f8fc"
     }
   ]
 }
