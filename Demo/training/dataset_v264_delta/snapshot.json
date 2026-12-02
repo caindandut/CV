@@ -14,5 +14,6 @@
   "test_ids_preserved": true,
   "artifact_manifest": "artifact_manifest.json",
   "verification_report": "verification_report.md",
-  "verification_data": "verification_delta.json"
-}\n
+  "verification_data": "verification_delta.json",
+  "integrity_followup": "integrity_followup.md"
+}

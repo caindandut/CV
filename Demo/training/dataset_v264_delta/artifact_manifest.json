@@ -19,14 +19,19 @@
       "sha256": "e47d98968f8e0d47b743bdebd4a2afad453c7d8b1453d1900a7249cb21d1de1b"
     },
     {
+      "path": "integrity_followup.md",
+      "bytes": 504,
+      "sha256": "76ceccae37cc1fbc8a0431e49723ae57cf4bd3b8b494a4026cf7a0322ffcd21a"
+    },
+    {
       "path": "manifest_delta.json",
       "bytes": 838,
       "sha256": "c8ad2149401663227d4ee41be474e0da1707aa350b819129bda3c9e7f23ab8e5"
     },
     {
       "path": "progress_5000.json",
-      "bytes": 38857,
-      "sha256": "7eabd77137c3ce2e9e54713b3262d7fc36dc13757aed8973e289e7a111fe6b55"
+      "bytes": 39105,
+      "sha256": "2b637b51b2c19d9671efa2344268942f11392576540f9f89c4d7514891148648"
     },
     {
       "path": "review_evidence/candidate_contact_sheet.jpg",
@@ -74,4 +79,4 @@
       "sha256": "42c807aecadd92ff71d207bf35c491fff0ba6a37851238b5674ad70366925b52"
     }
   ]
-}\n
+}
