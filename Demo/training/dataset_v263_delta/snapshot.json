@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v263_delta",
+  "as_of": "2026-12-02",
+  "parent_main_commit": "7aba31bd83f803473ce3362c1b6ae301bd253d74",
+  "parent_snapshot": "dataset_v262_delta",
+  "report": "../cloud_handoff/review_session_2026-12-02_v263.md",
+  "accepted_clean_images_after": 1321,
+  "pending_review_images_after": 25,
+  "remaining_to_goal": 3679,
+  "split_counts_after": {
+    "train": 1022,
+    "validation": 231,
+    "test_locked": 68
+  },
+  "new_accepted_images": 0,
+  "accepted_duplicate_rows_excluded": 2,
+  "existing_labels_corrected": 1,
+  "test_split_unchanged": true,
+  "pending_counts_toward_goal": false,
+  "application_order": [
+    "apply exclusions.json to parent accepted manifest",
+    "apply label override from corrections.json",
+    "use verification_delta.json for resulting counts"
+  ],
+  "historical_parent_snapshots_unchanged": true,
+  "historical_aggregate_class_box_totals": "unresolved; retained without recalculation"
+}

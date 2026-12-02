@@ -1,0 +1,144 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-02",
+  "main_head_reviewed": "7aba31bd83f803473ce3362c1b6ae301bd253d74",
+  "parent_manifest": "Demo/training/dataset_v261/manifest.json plus dataset_v262_delta/manifest_delta.json",
+  "parent_manifest_rows_checked": 2484,
+  "candidate_images_visually_inspected": 9,
+  "disposition_counts": {
+    "newly_accepted": 0,
+    "already_accepted_unique_source_pages": 5,
+    "existing_page_corrected": 1,
+    "excluded_labelability": 3
+  },
+  "near_duplicate_screen": {
+    "method": "64-bit DCT perceptual hash; exact Commons page ID/source identity checked first",
+    "candidate_minimum_parent_hamming_distances": {
+      "113561568": 19,
+      "113561496": 17,
+      "199927838": 17,
+      "6373843": 19,
+      "115770748": 21,
+      "115770738": 17,
+      "115770740": 17,
+      "115770739": 19,
+      "115770742": 19
+    },
+    "duplicate_cutoff_hamming_distance": 6,
+    "exact_source_pages_already_present": 6,
+    "exact_source_pages_checked_in_parent_v262": true,
+    "phash_distances_reference": "v261 parent manifest; exact Commons page IDs additionally checked against v262 delta"
+  },
+  "candidates": [
+    {
+      "pageid": 113561568,
+      "title": "A motor biker in Vietnam (25093094107).jpg",
+      "author": "Vinnie Cartabiano",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_motor_biker_in_Vietnam_(25093094107).jpg",
+      "disposition": "excluded_labelability",
+      "reason": "No clear foreground motorcycle/body box in the selfie-like crop; distant traffic is too small.",
+      "parent_source_pageid_present": true,
+      "nearest_parent_perceptual_hash_distance": 19
+    },
+    {
+      "pageid": 113561496,
+      "title": "Motorcycle in Vietnam (27834499599).jpg",
+      "author": "Vinnie Cartabiano",
+      "license": "CC BY 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Motorcycle_in_Vietnam_(27834499599).jpg",
+      "disposition": "already_in_dataset",
+      "reason": "Exact page ID already accepted in train as commons_vietnam/Vietnam_NgoGiaTu_touring_commuters_manual_v221.png.",
+      "parent_source_pageid_present": true,
+      "nearest_parent_perceptual_hash_distance": 17,
+      "existing_accepted_record_id": "commons_vietnam/Vietnam_NgoGiaTu_touring_commuters_manual_v221.png",
+      "parent_accepted_duplicate_excluded": "commons_vietnam/Motorcycle_in_Vietnam_pair_riders_manual_v185.png",
+      "canonical_split_after_delta": "train"
+    },
+    {
+      "pageid": 199927838,
+      "title": "Motorbike river ferry Vietnam.jpg",
+      "author": "Gzzz",
+      "license": "CC BY-SA 4.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Motorbike_river_ferry_Vietnam.jpg",
+      "disposition": "already_in_dataset",
+      "reason": "Exact page ID already accepted in train as commons_vietnam/CaiVon_river_motorbike_ferry_commuters_manual_v229.png.",
+      "parent_source_pageid_present": true,
+      "nearest_parent_perceptual_hash_distance": 17,
+      "existing_accepted_record_id": "commons_vietnam/CaiVon_river_motorbike_ferry_commuters_manual_v229.png"
+    },
+    {
+      "pageid": 6373843,
+      "title": "Red Motorcycle in Vietnam.jpg",
+      "author": "Andrew Kneebone",
+      "license": "CC BY-SA 2.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Red_Motorcycle_in_Vietnam.jpg",
+      "disposition": "already_in_dataset",
+      "reason": "The parent has this exact Commons source in both train and validation. v263 keeps the cleaner manually reviewed train canonical and excludes the validation duplicate, closing source-level split leakage.",
+      "parent_source_pageid_present": true,
+      "nearest_parent_perceptual_hash_distance": 19,
+      "existing_accepted_record_id": "commons_vietnam/Red_Motorcycle_in_Vietnam_riders_manual_v182.png",
+      "parent_accepted_record_id_excluded": "commons_vietnam/Vietnam_red_honda_unhelmeted_commuters_manual_v221.png",
+      "canonical_split_after_delta": "train"
+    },
+    {
+      "pageid": 115770748,
+      "title": "Vietnam-0539.jpg",
+      "author": "BluesyPete",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vietnam-0539.jpg",
+      "disposition": "excluded_labelability",
+      "reason": "Heavy tree cargo obscures rider and motorcycle geometry.",
+      "parent_source_pageid_present": true,
+      "nearest_parent_perceptual_hash_distance": 21
+    },
+    {
+      "pageid": 115770738,
+      "title": "Vietnam-0647.jpg",
+      "author": "BluesyPete",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vietnam-0647.jpg",
+      "disposition": "already_in_dataset",
+      "reason": "Exact page ID already accepted in train as commons_vietnam/Northern_highway_pig_transport_02_manual_v224.png.",
+      "parent_source_pageid_present": true,
+      "nearest_parent_perceptual_hash_distance": 17,
+      "existing_accepted_record_id": "commons_vietnam/Northern_highway_pig_transport_02_manual_v224.png"
+    },
+    {
+      "pageid": 115770740,
+      "title": "Vietnam-0648.jpg",
+      "author": "BluesyPete",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vietnam-0648.jpg",
+      "disposition": "already_in_dataset",
+      "reason": "Exact page ID already accepted in train as commons_vietnam/rural_animal_transport_cages_manual_v211.png.",
+      "parent_source_pageid_present": true,
+      "nearest_parent_perceptual_hash_distance": 17,
+      "existing_accepted_record_id": "commons_vietnam/rural_animal_transport_cages_manual_v211.png"
+    },
+    {
+      "pageid": 115770739,
+      "title": "Vietnam-0649.jpg",
+      "author": "BluesyPete",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vietnam-0649.jpg",
+      "disposition": "excluded_labelability",
+      "reason": "Multiple overlapping pig-carrying motorcycles and riders; boxes/helmet status are not cleanly separable.",
+      "parent_source_pageid_present": true,
+      "nearest_parent_perceptual_hash_distance": 19
+    },
+    {
+      "pageid": 115770742,
+      "title": "Vietnam-0778.jpg",
+      "author": "BluesyPete",
+      "license": "CC BY-SA 3.0",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Vietnam-0778.jpg",
+      "disposition": "corrected_existing",
+      "reason": "Already accepted in train; corrected seated rider class 1 to class 2 and reboxed full rider.",
+      "parent_source_pageid_present": true,
+      "nearest_parent_perceptual_hash_distance": 19,
+      "existing_accepted_record_id": "commons_vietnam/rural_newspaper_delivery_loudspeaker_manual_v211.png"
+    }
+  ],
+  "note": "The two apparently promising photos were exact source-page matches already in the dataset; they were not counted again. One previously accepted annotation was corrected separately."
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "retrieved_utc": "2026-12-02",
+  "source": "Wikimedia Commons",
+  "pageid": 115770742,
+  "source_title": "File:Vietnam-0778.jpg",
+  "author": "BluesyPete",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Vietnam-0778.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "commons_sha1": "28aaea234a4364e0a3bf3970bc116d7d9d8f4576",
+  "commons_categories": [
+    "Freight motorcycles in Vietnam",
+    "Hai Duong City",
+    "Motorcycles in Vietnam",
+    "Newspapers of Vietnam",
+    "People wearing conical straw hats in Vietnam"
+  ],
+  "source_original_path": "Demo/training/dataset_v211/source_originals/115770742.jpg",
+  "source_original_sha256": "05244c834bded949074b5ec1bc85addf9c89dc13b87e87d040d75b06d9490006",
+  "source_original_dimensions": [
+    1712,
+    2288
+  ],
+  "attribution": "BluesyPete, “Vietnam-0778.jpg,” Wikimedia Commons, CC BY-SA 3.0.",
+  "location_evidence": "Commons categories identify Hai Duong City and Motorcycles in Vietnam; exact scene and a freight motorcycle are visually consistent with this context.",
+  "license_note": "This record applies only to this Commons photograph and its annotation overlay. It does not alter DataSet2 video permission or licensing."
+}

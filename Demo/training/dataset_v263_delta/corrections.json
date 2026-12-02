@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "operation": "replace_label",
+  "source_image_id": "commons_vietnam/rural_newspaper_delivery_loudspeaker_manual_v211.png",
+  "parent_image_path": "Demo/training/dataset_v211/train/images/commons_vietnam__rural_newspaper_delivery_loudspeaker_manual_v211.png",
+  "parent_image_lfs_sha256": "fc46b5a5ed80be6f22dd33f28aa0dffc154b709f192ad50c76fe5d82658a9ca0",
+  "parent_label_path": "Demo/training/dataset_v211/train/labels/commons_vietnam__rural_newspaper_delivery_loudspeaker_manual_v211.txt",
+  "parent_label_sha256": "aa039158419c7bf6d5cabd8360b58d8117afa251ca12f2e53233e1894698bcac",
+  "replacement_label_path": "label_overrides/train/commons_vietnam__rural_newspaper_delivery_loudspeaker_manual_v211.txt",
+  "replacement_label_sha256": "c443f2a50cafbc8cfd57c6f1a290262e4aa871c6f18ff617eb2aa487a8621191",
+  "image_dimensions": [
+    1712,
+    2288
+  ],
+  "annotations_before": [
+    [
+      0,
+      0.566589,
+      0.716783,
+      0.759346,
+      0.541958
+    ],
+    [
+      1,
+      0.525701,
+      0.515734,
+      0.373832,
+      0.611888
+    ]
+  ],
+  "annotations_after": [
+    [
+      0,
+      0.566589,
+      0.716783,
+      0.759346,
+      0.541958
+    ],
+    [
+      2,
+      0.745035,
+      0.517701,
+      0.508762,
+      0.955857
+    ]
+  ],
+  "box_count_before": 2,
+  "box_count_after": 2,
+  "class_box_delta": {
+    "0": 0,
+    "1": -1,
+    "2": 1
+  },
+  "split": "train",
+  "new_image_count": 0,
+  "reason": "The person is a seated rider wearing a conical straw hat and face covering, not a motorcycle helmet. Commons categorizes the scene as People wearing conical straw hats in Vietnam. The prior class-1 box began below the head and covered mostly the newspaper cargo; the replacement reboxes the full visible rider and assigns class 2. The motorcycle box is retained. A distant cyclist at left is not included because it is not clearly a motorcycle target.",
+  "review_evidence": "review_evidence/correction_115770742_overlay.jpg",
+  "overlay_dimensions": [
+    1280,
+    1711
+  ],
+  "source_metadata": "source_metadata/commons_115770742.json",
+  "source_license": "CC BY-SA 3.0",
+  "overlay_sha256": "756715ad8280a3dc66bf28509e319876d06098db7f71da874e28544f47959b96"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v263_delta",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "bytes": 1116,
+      "sha256": "87a43fd42a9899f7ebfba1db6352e68d5eb2b41b2d6931d5ea94cc8e8bfe4803"
+    },
+    {
+      "path": "ATTRIBUTION.md",
+      "bytes": 693,
+      "sha256": "625eb8fb5e1541f1228a3826812946b041e6db1c3fd63e1ec86b5ae65e26686f"
+    },
+    {
+      "path": "snapshot.json",
+      "bytes": 968,
+      "sha256": "495e031733b32db7979e06280e1a44a8080300a5549e3a70d6231730bfff25a1"
+    },
+    {
+      "path": "candidate_audit.json",
+      "bytes": 6872,
+      "sha256": "a12c7dcfc22d0d0efc12840a88db50cf03e519404013f68b61e281aad79568d2"
+    },
+    {
+      "path": "corrections.json",
+      "bytes": 2215,
+      "sha256": "98fe616927deddc3374cb56f24ffc8436eb2b90db892ca031dbdda838104fcb6"
+    },
+    {
+      "path": "exclusions.json",
+      "bytes": 2671,
+      "sha256": "052890a00448460fbfc4a9670321f0373c54ada7e769a9301d6d438ad6115774"
+    },
+    {
+      "path": "verification_delta.json",
+      "bytes": 3246,
+      "sha256": "3fc45e1f5914d17f078217d5661d359adaa57e615c8cbb3aed135a550c801bde"
+    },
+    {
+      "path": "label_overrides/train/commons_vietnam__rural_newspaper_delivery_loudspeaker_manual_v211.txt",
+      "bytes": 76,
+      "sha256": "c443f2a50cafbc8cfd57c6f1a290262e4aa871c6f18ff617eb2aa487a8621191"
+    },
+    {
+      "path": "source_metadata/commons_115770742.json",
+      "bytes": 1286,
+      "sha256": "b23dd04b6ac8c4688c27ebf2c4b8a9905c61e9532af159958ec07812b426f1af"
+    },
+    {
+      "path": "review_evidence/correction_115770742_overlay.jpg",
+      "bytes": 399221,
+      "sha256": "756715ad8280a3dc66bf28509e319876d06098db7f71da874e28544f47959b96"
+    }
+  ]
+}

@@ -2,19 +2,19 @@
   "schema_version": 1,
   "as_of": "2026-12-02",
   "goal_images": 5000,
-  "accepted_clean_images": 1323,
-  "remaining_to_goal": 3677,
+  "accepted_clean_images": 1321,
+  "remaining_to_goal": 3679,
   "pending_review_images": 25,
-  "snapshot": "dataset_v262_delta (incremental overlay on dataset_v261 at 63b31bf4b6d85c8b74c6dd416eba5c4eb7a65a9a)",
+  "snapshot": "dataset_v263_delta (correction and duplicate exclusions over dataset_v262_delta at 7aba31bd83f803473ce3362c1b6ae301bd253d74)",
   "accepted_split_counts": {
-    "train": 1023,
-    "validation": 232,
+    "train": 1022,
+    "validation": 231,
     "test_locked": 68
   },
-  "newly_accepted_this_batch": 1,
+  "newly_accepted_this_batch": 0,
   "new_batch_class_box_counts": {
-    "0": 2,
-    "1": 1,
+    "0": 0,
+    "1": 0,
     "2": 0
   },
   "total_class_box_counts": {
@@ -25,7 +25,7 @@
   "original_dataset_unchanged": true,
   "test_split_locked": true,
   "pending_counts_toward_goal": false,
-  "verification_report": "../dataset_v262_delta/verification_delta.json",
+  "verification_report": "../dataset_v263_delta/verification_delta.json",
   "notes": [
     "Counts are individually reviewed images, not boxes; duplicate and pending rows do not count.",
     "dataset_v203 audited all 1,492 pending DataSet2 items: 335 unique canonical frames accepted (279 train, 56 val), 1,132 redundant variants excluded, 25 items held pending in group_0000 to maintain test lock.",
@@ -92,31 +92,39 @@
     "dataset_v260 ingested 4 newly manually reviewed Vietnam motorcycle images from Wikimedia Commons with open licenses (CC BY-SA 4.0 / CC BY-SA 4.0 / CC BY-SA 3.0 / CC0), adding 26 clean bounding boxes (14 Class 0, 10 Class 1, 2 Class 2): Hanoi hostel unhelmeted couple on Honda Wave with 2 rare Class 2 unhelmeted riders and parked bikes (RG72, train), Hanoi Hang Bo street commuters on red Wave, black scooter and Super Dream (RG72, train), Vietnam CSGT traffic police patrol motorcycle with seated officer & street commuters (Ngô Trung, val), and Hanoi Dong Kinh Nghia Thuc square traffic commuters outside Shark Jaws building (Arnaud Matar, val). Zero leakage between splits, test split locked at 68 images. Total clean images reaches 1,318.",
     "dataset_v261 ingested 4 newly manually reviewed Vietnam motorcycle images from Wikimedia Commons with open licenses (CC BY-SA 4.0 / CC BY-SA 4.0 / CC BY-SA 3.0 / CC BY 4.0), adding 32 clean bounding boxes (18 Class 0, 14 Class 1, 0 Class 2): Hanoi Cau Go street women commuters on black scooter & parked bikes (RG72, train), Hanoi shaded street parked Air Blade & Super Dream, street commuters (RG72, train), Cho Lon Trang Tu street heavy cargo transport & commuters (Milei.vencel, val), and Nha Trang coastal boulevard multi-lane traffic commuters (Rayrayokocha, val). Zero leakage between splits, test split locked at 68 images. Total clean images reaches 1,322.",
     "2026-12-02 review session: no new image admitted; 3 Commons candidates screened (1 excluded, 2 deferred) and 1 existing v245 source skipped. See cloud_handoff/review_session_2026-12-02.md for the dated review and unresolved metadata reconciliation.",
-    "dataset_v262_delta adds 1 individually visually reviewed, clean Vietnam Commons image to validation (2 class 0 motorcycle boxes, 1 class 1 helmeted seated rider box). It carries forward all 25 pending images and the locked 68-image test split unchanged. See review_session_2026-12-02_v262.md and dataset_v262_delta/verification_delta.json."
+    "dataset_v262_delta adds 1 individually visually reviewed, clean Vietnam Commons image to validation (2 class 0 motorcycle boxes, 1 class 1 helmeted seated rider box). It carries forward all 25 pending images and the locked 68-image test split unchanged. See review_session_2026-12-02_v262.md and dataset_v262_delta/verification_delta.json.",
+    "dataset_v263_delta adds 0 images, removes 2 exact-source duplicate rows (one train crop and one validation duplicate that leaked the same Commons source across splits), and corrects one existing class-1 rider label to class 2. Result: 1,321 accepted clean images, 25 pending, 3,679 remaining; train 1,022, validation 231, locked test 68. Historical aggregate box totals remain unresolved; documented v263 box delta is class 0:-3, class 1:-4, class 2:-1. See review_session_2026-12-02_v263.md and dataset_v263_delta/verification_delta.json."
   ],
   "latest_review_session": {
-    "report": "review_session_2026-12-02_v262.md",
-    "based_on_main_head": "63b31bf4b6d85c8b74c6dd416eba5c4eb7a65a9a",
-    "snapshot": "dataset_v262_delta (parent dataset_v261)",
-    "new_accepted_images": 1,
-    "newly_reviewed_external_candidates": 5,
+    "report": "review_session_2026-12-02_v263.md",
+    "based_on_main_head": "7aba31bd83f803473ce3362c1b6ae301bd253d74",
+    "snapshot": "dataset_v263_delta (parent dataset_v262_delta)",
+    "new_accepted_images": 0,
+    "newly_reviewed_external_candidates": 9,
     "external_candidate_dispositions": {
-      "accepted": 1,
-      "excluded_for_labelability": 3,
-      "already_in_dataset": 1
+      "accepted": 0,
+      "already_in_dataset": 6,
+      "excluded_for_labelability": 3
     },
-    "accepted_clean_images": 1323,
+    "corrected_existing_annotations": 1,
+    "accepted_duplicate_rows_excluded": 2,
+    "accepted_clean_images": 1321,
     "pending_review_images": 25,
-    "remaining_to_goal": 3677,
+    "remaining_to_goal": 3679,
     "accepted_split_counts": {
-      "train": 1023,
-      "validation": 232,
+      "train": 1022,
+      "validation": 231,
       "test_locked": 68
     },
     "new_batch_class_box_counts": {
-      "0": 2,
-      "1": 1,
+      "0": 0,
+      "1": 0,
       "2": 0
+    },
+    "class_box_delta": {
+      "0": -3,
+      "1": -4,
+      "2": -1
     },
     "test_split_unchanged": true,
     "class_box_total_reconciliation": "unresolved; historical parent totals retained without recalculation"
