@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v271_delta",
+  "base_head": "420f3b749d8ee51aa661c3bc7154e1c76702b6fb",
+  "accepted_images_added": 1,
+  "pending_images_added": 0,
+  "excluded_source_candidates": 14,
+  "items": [
+    {
+      "image": "train/images/commons_vietnam__Hanoi_ceramic_road_goods_motorcyclist_manual_v271.jpg",
+      "label": "train/labels/commons_vietnam__Hanoi_ceramic_road_goods_motorcyclist_manual_v271.txt",
+      "source_metadata": "source_metadata/commons_34228297.json",
+      "review_status": "accepted_clean",
+      "split": "train",
+      "sha256": "d08a6f6d564a05425569ac511d1f00c06ce780673c8b2a75649d1fa9eeb6d8a9",
+      "label_sha256": "30e077a96fb1f97fc2a85f9038800de759f588b21fd58b4a3294a9159ced4467",
+      "source_file_sha256": "bea0e084939d9d757ddcdfb0ea741a6c4443977784b087e5b0b3040992538dda",
+      "bounding_box_counts": {
+        "0": 1,
+        "1": 1,
+        "2": 0
+      },
+      "source_file_page_id": 34228297,
+      "width": 800,
+      "height": 899,
+      "phash": "389c1c62c3b19f9e",
+      "group": "group_erwin_verbruggen_hanoi_2014_06",
+      "source": "commons-page-id:34228297",
+      "labels": [
+        [
+          0,
+          0.560649,
+          0.66835,
+          0.796897,
+          0.533425
+        ],
+        [
+          1,
+          0.368477,
+          0.49734,
+          0.405501,
+          0.655798
+        ]
+      ]
+    }
+  ]
+}

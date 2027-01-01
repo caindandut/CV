@@ -1,0 +1,19 @@
+[
+  {
+    "id": "commons_vietnam/Hanoi_ceramic_road_goods_motorcyclist_manual_v271.jpg",
+    "title": "File:2014-06 vietnam 21 (14748767664).jpg",
+    "artist": "Erwin Verbruggen from Amsterdam, The Netherlands",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "page_url": "https://commons.wikimedia.org/wiki/File:2014-06_vietnam_21_(14748767664).jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/b/be/2014-06_vietnam_21_%2814748767664%29.jpg",
+    "sha256": "d08a6f6d564a05425569ac511d1f00c06ce780673c8b2a75649d1fa9eeb6d8a9",
+    "source_sha256": "bea0e084939d9d757ddcdfb0ea741a6c4443977784b087e5b0b3040992538dda",
+    "country": "VN",
+    "location_evidence": "The Commons description identifies the scene as a woman transporting goods by motorcycle on Hanoi Ceramic Road in Hanoi, Vietnam; the page records coordinates 21.039750, 105.851020.",
+    "modifications": "Cropped source pixels [1500,600,2918,2193], resized to 800x899, and JPEG-encoded at quality 94. One motorcycle (class 0) and its seated rider wearing a visible hard-shell helmet (class 1) were boxed separately. The motorcycle box includes its load-bearing frame and attached cargo rack; the rider box covers the visible rider. Other road vehicles were not motorbikes. The derivative and annotations are distributed under CC BY-SA 2.0.",
+    "annotation_license": "CC BY-SA 2.0",
+    "split": "train",
+    "source_page_id": 34228297
+  }
+]

@@ -2,12 +2,12 @@
   "schema_version": 1,
   "as_of": "2027-01-01",
   "goal_images": 5000,
-  "accepted_clean_images": 1325,
-  "remaining_to_goal": 3675,
+  "accepted_clean_images": 1326,
+  "remaining_to_goal": 3674,
   "pending_review_images": 25,
-  "snapshot": "dataset_v270_delta (verified +1 over main e30c38d3238a4327a1e5e3a40c49c9497e0ab8a4; 6 other candidates already reviewed or excluded)",
+  "snapshot": "dataset_v271_delta (verified +1 over main 420f3b749d8ee51aa661c3bc7154e1c76702b6fb; 14 other candidates already reviewed or excluded)",
   "accepted_split_counts": {
-    "train": 1026,
+    "train": 1027,
     "validation": 231,
     "test_locked": 68
   },
@@ -18,14 +18,14 @@
     "2": 0
   },
   "total_class_box_counts": {
-    "0": 2537,
-    "1": 1530,
+    "0": 2538,
+    "1": 1531,
     "2": 662
   },
   "original_dataset_unchanged": true,
   "test_split_locked": true,
   "pending_counts_toward_goal": false,
-  "verification_report": "../dataset_v270_delta/verification_delta.json",
+  "verification_report": "../dataset_v271_delta/verification_delta.json",
   "notes": [
     "Counts are individually reviewed images, not boxes; duplicate and pending rows do not count.",
     "dataset_v203 audited all 1,492 pending DataSet2 items: 335 unique canonical frames accepted (279 train, 56 val), 1,132 redundant variants excluded, 25 items held pending in group_0000 to maintain test lock.",
@@ -104,7 +104,8 @@
     "dataset_v268 class-box aggregate values carry forward historical totals that were not fully reconciled; this batch independently verifies 1 class-0 box, 0 class-1 boxes, and 2 class-2 boxes.",
     "dataset_v269_delta screened 11 openly licensed/attributed Commons sources: 10 were exact pHash matches to already accepted rows and were not copied; one new image passed visual, license, and duplicate checks and was added to train.",
     "dataset_v269 class-box aggregate values carry forward unreconciled historical totals; this batch independently verifies 5 class-0, 1 class-1, and 2 class-2 boxes. Twenty-five pending rows remain excluded from the goal.",
-    "dataset_v270_delta screened seven Commons sources: three were exact pHash matches to accepted rows, two source identities were already accepted, one was excluded for poor labelability, and one new CC BY-SA 4.0 image was added to train. This batch adds 1 class-0 and 1 class-1 box; historical totals remain unreconciled. Test stays locked at 68."
+    "dataset_v270_delta screened seven Commons sources: three were exact pHash matches to accepted rows, two source identities were already accepted, one was excluded for poor labelability, and one new CC BY-SA 4.0 image was added to train. This batch adds 1 class-0 and 1 class-1 box; historical totals remain unreconciled. Test stays locked at 68.",
+    "dataset_v271 added one individually reviewed, licensed Hanoi Ceramic Road image with one motorcycle and one seated helmeted rider. Fourteen other Commons candidates were identified as duplicates, previously accepted, or unsuitable for clean boxes; 25 pending images remain excluded from the goal. Test remains locked at 68."
   ],
   "latest_review_session": {
     "report": "review_session_2027-01-01_v270.md",

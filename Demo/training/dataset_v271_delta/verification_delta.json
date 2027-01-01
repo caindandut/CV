@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v271_delta",
+  "verification_date": "2027-01-01",
+  "base_head": "420f3b749d8ee51aa661c3bc7154e1c76702b6fb",
+  "accepted_clean_images_before": 1325,
+  "accepted_clean_images_added": 1,
+  "accepted_clean_images_after": 1326,
+  "pending_review_images": 25,
+  "pending_counted_toward_goal": false,
+  "goal_images": 5000,
+  "remaining_to_goal": 3674,
+  "split_counts_after": {
+    "train": 1027,
+    "validation": 231,
+    "test_locked": 68
+  },
+  "new_batch_class_box_counts": {
+    "0": 1,
+    "1": 1,
+    "2": 0
+  },
+  "test_split_ids_changed": false,
+  "source_split_leakage_check": "Commons page ID 34228297 and its source title were absent from the 2,487-row parent manifest and attribution ledger. The source is Erwin Verbruggen’s Hanoi Ceramic Road photo (29 June 2014), distinct from the Hoi An photo already in train and the Mui Ne photo in validation. It is assigned to train under a new Hanoi June 2014 source group. No same-scene source or crop was found.",
+  "duplicate_check": "The source page ID was absent from the parent manifest and attribution ledger. DCT pHash on the final derivative is 389c1c62c3b19f9e; nearest parent row train/IMG_5030-2_MOV-10_jpg.rf.78f22d2938086cd70e602960f4be9067.jpg was distance 18/64, above the <=6 duplicate cutoff. Distance to the v270 accepted derivative is 30/64. No duplicate was added.",
+  "label_geometry_check": "The 800x899 derivative has separate boxes for the visible motorcycle and its seated rider wearing a visible turquoise hard-shell helmet. The motorcycle box covers the motorcycle and load-bearing rack; the rider box follows the visible helmet, upper body and legs. The rider and motorcycle are separate labels. No class-2 object is visible.",
+  "visual_review": "The actual 2,918x2,193 original was inspected, followed by the crop, final 800x899 derivative, and rendered overlay. Other visible road vehicles are cars/trucks; no additional motorcycle was clear in this crop.",
+  "license": "Erwin Verbruggen, Wikimedia Commons page 34228297, CC BY-SA 2.0. Crop/resize/JPEG changes are recorded in source_metadata and ATTRIBUTION.md. The derivative and annotations are distributed under CC BY-SA 2.0.",
+  "class_box_total_counts": "Historical cumulative totals remain as the prior report records; this delta independently adds 1 class-0, 1 class-1 and 0 class-2 boxes."
+}
