@@ -5,7 +5,7 @@
   "accepted_clean_images": 1322,
   "remaining_to_goal": 3678,
   "pending_review_images": 25,
-  "snapshot": "dataset_v267_delta (review-only over main 1913e9c571a5ff162911b16f4aac6e973875b080)",
+  "snapshot": "dataset_v267_delta (review-only over main 1913e9c571a5ff162911b16f4aac6e973875b080; pointer corrected on main 9eaf4059e76d7a4ddb46d78b962462c8d3201bfe)",
   "accepted_split_counts": {
     "train": 1023,
     "validation": 231,
@@ -25,7 +25,7 @@
   "original_dataset_unchanged": true,
   "test_split_locked": true,
   "pending_counts_toward_goal": false,
-  "verification_report": "../dataset_v266_delta/verification_delta.json",
+  "verification_report": "../dataset_v267_delta/verification_delta.json",
   "notes": [
     "Counts are individually reviewed images, not boxes; duplicate and pending rows do not count.",
     "dataset_v203 audited all 1,492 pending DataSet2 items: 335 unique canonical frames accepted (279 train, 56 val), 1,132 redundant variants excluded, 25 items held pending in group_0000 to maintain test lock.",
