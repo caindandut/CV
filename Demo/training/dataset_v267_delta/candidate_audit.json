@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-12-02",
+  "based_on_main_head": "1913e9c571a5ff162911b16f4aac6e973875b080",
+  "review_scope": "Thirteen Wikimedia Commons image files were downloaded and visually screened. Source identity and project DCT pHash were checked against the current accepted ledger; original files were inspected, with previews used only to inspect whole-frame composition.",
+  "duplicate_method": "Source title/page identity plus the project's grayscale 32x32 DCT pHash; Hamming distance <= 6 is excluded as a duplicate/near-duplicate.",
+  "checked_parent_manifest": "Demo/training/dataset_v261/manifest.json (2,483 rows); source history and existing versioned Commons artifacts were also checked.",
+  "summary": {
+    "candidates_screened": 13,
+    "accepted_new": 0,
+    "already_reviewed_or_duplicate": 10,
+    "excluded_for_labelability": 3
+  },
+  "candidates": [
+    {
+      "title": "File:Vietnam, Hanoi, Motorradfahrerin.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Vietnam,_Hanoi,_Motorradfahrerin.jpg",
+      "source_sha256": "dc8b4540e4067816faf5eeceb8cee002bdab074d102c6aeb60228c893a4bec42",
+      "license": "CC BY-SA 4.0",
+      "disposition": "excluded_for_labelability",
+      "review": "Visually inspected original (5184x2920): tight close-up of a helmeted head; no motorcycle or seated/driving rider body is visible."
+    },
+    {
+      "title": "File:A motor biker in Vietnam (25093094107).jpg",
+      "page_id": 113561568,
+      "url": "https://commons.wikimedia.org/wiki/File:A_motor_biker_in_Vietnam_(25093094107).jpg",
+      "source_sha256": "c834e3e26fdb38a20b9e1db6b4f9e1a1e2c3e79cf6b689ce115f8ea6748836aa",
+      "disposition": "excluded_for_labelability_source_already_recorded",
+      "review": "Source title is already in the attribution ledger. Visual inspection shows a large foreground rider without the motorcycle in frame and only a small distant motorbike; no clean added box set."
+    },
+    {
+      "title": "File:A White Motorcycle on the street.jpg",
+      "page_id": 116548038,
+      "url": "https://commons.wikimedia.org/wiki/File:A_White_Motorcycle_on_the_street.jpg",
+      "source_sha256": "4f5c1d6936d4967b9cc6566887c715a96ca7902b7c2c134f52007f0ae7700ecb",
+      "license": "CC BY-SA 4.0",
+      "disposition": "already_in_dataset_exact_duplicate",
+      "matching_accepted_path": "commons_vietnam/Hanoi_white_Vespa_scooter_parked_manual_v237.png",
+      "minimum_parent_phash_hamming": 0,
+      "review": "Clear parked scooter, but same image/perceptual hash as the accepted v237 item."
+    },
+    {
+      "title": "File:Hanoi Vietnam Waiting-at-the-red-lights-01.jpg",
+      "page_id": 37247323,
+      "url": "https://commons.wikimedia.org/wiki/File:Hanoi_Vietnam_Waiting-at-the-red-lights-01.jpg",
+      "source_sha256": "f200d2e9f84a93b420fa4f3152a3f2f64bcd484e991079e01bbc90e5c7b6952f",
+      "license": "CC BY-SA 3.0",
+      "disposition": "already_in_dataset_exact_duplicate",
+      "matching_accepted_path": "commons_vietnam/Hanoi_intersection_red_light_manual_v208.png",
+      "minimum_parent_phash_hamming": 0,
+      "review": "Close-up rider image without motorcycle body; also matches the existing v208 source exactly by pHash."
+    },
+    {
+      "title": "File:Kim Ma motorbike traffic HN.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Kim_Ma_motorbike_traffic_HN.jpg",
+      "source_sha256": "37fb1a55ddfb1e0ea60ce35ca7cead9d2e9ac61f939d6c7165377592f9ff31a9",
+      "disposition": "already_in_dataset_exact_duplicate",
+      "matching_accepted_path": "commons_vietnam/Hanoi_NguyenChiThanh_commuters_manual_v229.png",
+      "minimum_parent_phash_hamming": 0,
+      "review": "Same traffic scene as accepted v229 image."
+    },
+    {
+      "title": "File:2014-06 vietnam 21 (14748767664).jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:2014-06_vietnam_21_(14748767664).jpg",
+      "source_sha256": "bea0e084939d9d757ddcdfb0ea741a6c4443977784b087e5b0b3040992538dda",
+      "disposition": "near_duplicate_excluded",
+      "minimum_parent_phash_hamming": 4,
+      "nearest_accepted_id": "train/IMG_5030-2_MOV-7_jpg.rf.83639377fe0b327aba0962edfe46ce08.jpg",
+      "review": "Visible cargo rider on the Hanoi Ceramic Road, but the project pHash is within the <=6 exclusion threshold."
+    },
+    {
+      "title": "File:Motorcikistoj surstrate en Hanojo 01.jpg",
+      "url": "https://commons.wikimedia.org/wiki/File:Motorcikistoj_surstrate_en_Hanojo_01.jpg",
+      "source_sha256": "e139c9cca1eb306d66d72dd438e57dc598b67c84b22c1cc6a3d430570dcc4058",
+      "license": "CC BY-SA 4.0",
+      "disposition": "near_duplicate_and_low_labelability",
+      "minimum_parent_phash_hamming": 3,
+      "nearest_accepted_id": "train/IMG_5075_MOV-27_jpg.rf.2ae6f6afff7dc539a2add92096a7fca2.jpg",
+      "review": "Dense, soft-focus traffic with overlapping bikes/riders; also inside the pHash exclusion threshold."
+    },
+    {
+      "title": "File:Hà Giang, 12-2014 - Flickr - Khánh Hmoong.jpg",
+      "page_id": 92667347,
+      "url": "https://commons.wikimedia.org/wiki/File:H%C3%A0_Giang,_12-2014_-_Flickr_-_Kh%C3%A1nh_Hmoong.jpg",
+      "source_sha256": "9f6856a24932272aade72384f372905af1655928ebe88346acfc1409166ea712",
+      "license": "CC BY 2.0",
+      "disposition": "already_in_dataset_exact_duplicate",
+      "matching_accepted_path": "commons_vietnam/HaGiang_misty_mountain_pass_motorcycle_manual_v235.png",
+      "minimum_parent_phash_hamming": 0,
+      "review": "Same misty mountain-road photo as accepted v235 item."
+    },
+    {
+      "title": "File:Virinoj-motorciklistoj en Nha Trang 01.jpg",
+      "page_id": 12474431,
+      "url": "https://commons.wikimedia.org/wiki/File:Virinoj-motorciklistoj_en_Nha_Trang_01.jpg",
+      "source_sha256": "d44a7939e4253af99783026cd4cc4d2ab96ebf0b2c523d876a0f4eb9040b5193",
+      "license": "CC BY-SA 4.0",
+      "disposition": "near_duplicate_excluded",
+      "matching_accepted_path": "commons_vietnam/Hanoi_tour_motorcycle_riders_manual_v230.png",
+      "minimum_parent_phash_hamming": 5,
+      "review": "Visually cropped, motion-blurred traffic; pHash is within the <=6 exclusion threshold."
+    },
+    {
+      "title": "File:Minsk motorcycle in Vietnam.jpg",
+      "page_id": 185886752,
+      "url": "https://commons.wikimedia.org/wiki/File:Minsk_motorcycle_in_Vietnam.jpg",
+      "source_sha256": "ebeca12700047caae5a0cda675d0e923cd5c860fb5353b8124f8c275a214eb37",
+      "disposition": "already_in_dataset_exact_duplicate",
+      "matching_accepted_path": "commons_vietnam/NorthernVietnam_mountain_road_parked_Minsk_manual_v236.png",
+      "minimum_parent_phash_hamming": 0,
+      "review": "Parked Minsk motorcycle visually inspected; exact pHash duplicate of accepted v236 image."
+    },
+    {
+      "title": "File:C HCMUE.jpg",
+      "page_id": 138874567,
+      "url": "https://commons.wikimedia.org/wiki/File:C_HCMUE.jpg",
+      "source_sha256": "33ef29a49080924927011873b76f273bd2791106aef152e854898087e107415e",
+      "license": "CC0",
+      "disposition": "excluded_for_labelability",
+      "review": "Orientation-normalized frame shows a tightly packed campus parking row with many overlapping scooters; individual vehicle boundaries are not separable."
+    },
+    {
+      "title": "File:-i---i- (26295300908).jpg",
+      "page_id": 113561635,
+      "url": "https://commons.wikimedia.org/wiki/File:-i---i-_(26295300908).jpg",
+      "source_sha256": "066684745251c6c7ca2f2d9ce20f83e5dc343ee8679e03bafc4a284d8a72a189",
+      "author": "Vinnie Cartabiano",
+      "license": "CC BY 2.0",
+      "disposition": "near_duplicate_and_low_labelability",
+      "minimum_parent_phash_hamming": 4,
+      "review": "Two parked motorcycles are partly occluded by standing people; no seated/driving rider. It also falls inside the duplicate threshold."
+    },
+    {
+      "title": "File:-i---i- (28679296457).jpg",
+      "page_id": 113561748,
+      "url": "https://commons.wikimedia.org/wiki/File:-i---i-_(28679296457).jpg",
+      "source_sha256": "2577394c0b500ff05c84c47279ca8a658e762411da6523545cee889fdea3ebf4",
+      "author": "Vinnie Cartabiano",
+      "license": "CC BY 2.0",
+      "disposition": "near_duplicate_excluded",
+      "minimum_parent_phash_hamming": 3,
+      "nearest_accepted_id": "train/IMG_5126_MOV-132_jpg.rf.62d08899bab86ee14cdc9094586577a1.jpg",
+      "review": "Two helmeted riders and one motorcycle are visible, but this source falls inside the pHash duplicate threshold."
+    }
+  ],
+  "class_box_total_reconciliation": "Historical cumulative box totals remain unresolved; this review adds zero boxes and leaves the inherited aggregate untouched."
+}
