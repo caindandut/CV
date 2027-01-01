@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v270_delta",
+  "verification_date": "2027-01-01",
+  "base_head": "e30c38d3238a4327a1e5e3a40c49c9497e0ab8a4",
+  "accepted_clean_images_before": 1324,
+  "accepted_clean_images_added": 1,
+  "accepted_clean_images_after": 1325,
+  "pending_review_images": 25,
+  "pending_counted_toward_goal": false,
+  "goal_images": 5000,
+  "remaining_to_goal": 3675,
+  "split_counts_after": {
+    "train": 1026,
+    "validation": 231,
+    "test_locked": 68
+  },
+  "new_batch_class_box_counts": {
+    "0": 1,
+    "1": 1,
+    "2": 0
+  },
+  "test_split_ids_changed": false,
+  "source_split_leakage_check": "Commons page ID 98859175 and source title were absent from the parent manifest and attribution ledger. The RG72 Nha Trang travel-series sources 98815150 and 98815158 are already in train; this source was assigned to train. No validation or test entry changed.",
+  "duplicate_check": "The source page ID was absent from the 2,487-row parent manifest and attribution ledger. DCT pHash on the final derivative was e232b8534df2113f; nearest parent row original_crops/image_84_jpg.rf.77f362c8f6ffcfe87395482d88d2ff98.png was distance 18/64, above the <=6 duplicate cutoff. No duplicate was added.",
+  "label_geometry_check": "The 800x1024 crop has separate boxes for one visible motorcycle and its seated rider wearing a clearly visible hard-shell helmet. Boxes were checked against the full 3072x2304 original, crop, and overlay. Other traffic overlaps or is cropped; pedestrians were excluded.",
+  "visual_review": "The actual full-size Commons image was inspected, followed by a crop, the final 800x1024 derivative, and its rendered label overlay.",
+  "license": "RG72, Wikimedia Commons page 98859175, CC BY-SA 4.0. Source and derivative changes are recorded in ATTRIBUTION.md and source_metadata/commons_98859175.json.",
+  "class_box_total_counts": "Historical cumulative totals remain unreconciled; this delta independently adds 1 class-0, 1 class-1, and 0 class-2 boxes."
+}

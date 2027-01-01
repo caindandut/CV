@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "audit_date": "2027-01-01",
+  "based_on_main_head": "e30c38d3238a4327a1e5e3a40c49c9497e0ab8a4",
+  "duplicate_method": "DCT pHash: grayscale image resized to 32x32, 8x8 low-frequency DCT, median threshold excluding DC; Hamming distance <=6 treated as a duplicate/near-duplicate.",
+  "parent_manifest_rows": 2487,
+  "candidates": [
+    {
+      "page_id": 86056476,
+      "title": "Life on the streets.jpg",
+      "decision": "already_reviewed_exact_phash_duplicate",
+      "match": "commons_vietnam/HCMC_street_life_traffic_flow_manual_v222.png",
+      "hamming_distance": 0
+    },
+    {
+      "page_id": 124404546,
+      "title": "View of street over coffee in Vietnam.jpg",
+      "decision": "already_reviewed_exact_phash_duplicate",
+      "match": "commons_vietnam/Vietnam_coffee_street_scooters_manual_v246.png",
+      "hamming_distance": 0
+    },
+    {
+      "page_id": 24311730,
+      "title": "Hanoi traffic (3694362965).jpg",
+      "decision": "already_reviewed_exact_phash_duplicate",
+      "match": "commons_vietnam/Hanoi_urban_traffic_commuters_manual_v233.png",
+      "hamming_distance": 0
+    },
+    {
+      "page_id": 29038061,
+      "title": "Sleeping man on his moped Vietnam.jpg",
+      "decision": "excluded_for_labelability",
+      "reason": "The visible person is resting/asleep on a stationary motorcycle; not a clear seated/driving rider. Distant traffic is too small for reliable rider boxes."
+    },
+    {
+      "page_id": 768967,
+      "title": "Mummed Woman on Moped Vietnam.jpg",
+      "decision": "source_already_in_accepted_ledger",
+      "match": "dataset_v184 accepted source; the current image is the same Commons page and was not recopied.",
+      "nearest_hamming_distance": 16
+    },
+    {
+      "page_id": 80522495,
+      "title": "Motorcyclist with Cement Bags - Downtown Hanoi - Vietnam (48072170431).jpg",
+      "decision": "source_already_in_accepted_ledger",
+      "match": "Commons page/source already occurs in the parent attribution and accepted manifest; not recopied.",
+      "nearest_hamming_distance": 18
+    },
+    {
+      "page_id": 98859175,
+      "title": "Virinoj-motorciklistoj en Nha Trang 01.jpg",
+      "decision": "accepted_clean",
+      "split": "train",
+      "new_boxes": {
+        "0": 1,
+        "1": 1,
+        "2": 0
+      },
+      "phash": "e232b8534df2113f",
+      "nearest_parent_hamming_distance": 18,
+      "nearest_parent_id": "original_crops/image_84_jpg.rf.77f362c8f6ffcfe87395482d88d2ff98.png"
+    }
+  ],
+  "disposition_counts": {
+    "accepted": 1,
+    "already_reviewed_or_duplicate": 5,
+    "excluded_for_labelability": 1
+  }
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "commons_vietnam/NhaTrang_women_motorcyclist_manual_v270.jpg",
+    "title": "File:Virinoj-motorciklistoj en Nha Trang 01.jpg",
+    "artist": "RG72",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "page_url": "https://commons.wikimedia.org/wiki/File:Virinoj-motorciklistoj_en_Nha_Trang_01.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/de/Virinoj-motorciklistoj_en_Nha_Trang_01.jpg",
+    "sha256": "d44a7939e4253af99783026cd4cc4d2ab96ebf0b2c523d876a0f4eb9040b5193",
+    "country": "VN",
+    "location_evidence": "The Commons file description identifies Nha Trang, Vietnam; the file is in the Women of Nha Trang category. The visible scene contains local scooter traffic.",
+    "modifications": "Cropped source pixels [0,0,1800,2304], resized to 800x1024 and JPEG-encoded at quality 92. One foreground scooter box (class 0) and its seated rider wearing a visible hard-shell helmet (class 1) were drawn separately. Adjacent overlapping/cropped traffic and pedestrians were left unlabeled. The derivative and annotation are distributed under CC BY-SA 4.0.",
+    "annotation_license": "CC BY-SA 4.0",
+    "split": "train",
+    "source_page_id": 98859175
+  }
+]
