@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v269_delta",
+  "verification_date": "2027-01-01",
+  "base_head": "f77a8eac3cb2a8853031bfd4a4a800fbcbb7b583",
+  "accepted_clean_images_before": 1323,
+  "accepted_clean_images_added": 1,
+  "accepted_clean_images_after": 1324,
+  "pending_review_images": 25,
+  "pending_counted_toward_goal": false,
+  "goal_images": 5000,
+  "remaining_to_goal": 3676,
+  "split_counts_after": {
+    "train": 1025,
+    "validation": 231,
+    "test_locked": 68
+  },
+  "new_batch_class_box_counts": {
+    "0": 5,
+    "1": 1,
+    "2": 2
+  },
+  "test_split_ids_changed": false,
+  "source_split_leakage_check": "Source page ID 4480495 and source title were absent from parent manifest/attribution records. The pHash minimum distance across 2,483 parent manifest rows was 18/64, above the <=6 duplicate cutoff. Assigned to train; no test IDs or splits changed.",
+  "label_geometry_check": "On the 960x720 derivative, five motorcycle boxes are separately placed over visible vehicles and three rider boxes are separate from them. Two additional riders had unclear headgear and were not labeled; distant/overlapping background traffic was omitted.",
+  "visual_review": "Full original and a crop of the foreground traffic were inspected, then the resized derivative and overlay were inspected.",
+  "license": "William Whyte, Wikimedia Commons page 4480495, CC BY-SA 2.0. Full source and modifications are recorded in ATTRIBUTION.md and source_metadata/commons_4480495.json.",
+  "class_box_total_counts": "Historical totals carried from prior progress remain unreconciled; this delta independently adds 5 class-0, 1 class-1, and 2 class-2 boxes."
+}

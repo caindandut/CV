@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v269_delta",
+  "base_head": "f77a8eac3cb2a8853031bfd4a4a800fbcbb7b583",
+  "accepted_images_added": 1,
+  "pending_images_added": 0,
+  "excluded_source_candidates": 10,
+  "items": [
+    {
+      "image": "train/images/commons_vietnam__saigon_street_scooters_manual_v269.jpg",
+      "label": "train/labels/commons_vietnam__saigon_street_scooters_manual_v269.txt",
+      "source_metadata": "source_metadata/commons_4480495.json",
+      "review_status": "accepted_clean",
+      "split": "train",
+      "sha256": "a7ba71e4f0cb209c8bdcac0f2f99e4761791e0196faba77a52f6c2421fa72db0",
+      "label_sha256": "3fcab40a59f6c11f4b611505b6a37870ed69c2192a59947aa93dc458cdd7e667",
+      "source_file_sha256": "a60f807324abdaa17a530a1d358132b1b88706078d3b6686efb50cf71a706857",
+      "bounding_box_counts": {
+        "0": 5,
+        "1": 1,
+        "2": 2
+      },
+      "source_file_page_id": 4480495,
+      "width": 960,
+      "height": 720,
+      "phash": "e86d2c2c37374c4d"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "audit_date": "2027-01-01",
+  "based_on_main_head": "f77a8eac3cb2a8853031bfd4a4a800fbcbb7b583",
+  "review_scope": "Eleven Commons image sources with explicit source-page license and attribution records were checked. Original images were retrieved and visually inspected; source title/page identity and pHash were checked against the parent ledger.",
+  "duplicate_method": "Project grayscale 32x32 DCT pHash; Hamming distance <=6 is excluded as duplicate/near-duplicate.",
+  "checked_parent_manifest": "Demo/training/dataset_v261/manifest.json (2,483 rows)",
+  "checked_parent_attribution": "Demo/training/dataset_v261/attribution.json (573 records)",
+  "summary": {
+    "candidates_screened": 11,
+    "accepted_new": 1,
+    "already_in_accepted_ledger_exact_phash": 10,
+    "excluded_for_labelability": 0
+  },
+  "candidates": [
+    {
+      "title": "File:Saigon street Scooters.jpg",
+      "page_id": 4480495,
+      "url": "https://commons.wikimedia.org/wiki/File:Saigon_street_Scooters.jpg",
+      "author": "William Whyte",
+      "license": "CC BY-SA 2.0",
+      "disposition": "accepted_clean",
+      "phash": "e86d2c2c37374c4d",
+      "nearest_parent_hamming_distance": 18,
+      "review": "Full original inspected. Five nearest motorcycles have distinguishable visible boundaries and are boxed separately. Three seated riders have clear helmet status: two without helmets (class 2), one with a helmet (class 1). Two other close riders' headgear is unclear, so their rider boxes were omitted; small/distant background traffic was not labeled. The source ID was absent from the parent manifest and attribution ledger."
+    },
+    {
+      "title": "File:Ho Chi Minh City, Vietnam, Street traffic.jpg",
+      "page_id": 86056479,
+      "license": "CC BY 4.0",
+      "disposition": "already_accepted_exact_phash_duplicate",
+      "matching_accepted_path": "commons_vietnam/HCMC_street_traffic_commuters_manual_v223.png",
+      "phash_hamming_distance": 0,
+      "review": "Same image was already in the accepted parent ledger. No new copy or count."
+    },
+    {
+      "title": "File:Vietnam 08 - 03 - taking the motos (3166779463).jpg",
+      "page_id": 23467064,
+      "license": "CC BY 2.0",
+      "disposition": "already_accepted_exact_phash_duplicate",
+      "matching_accepted_path": "commons_vietnam/Hanoi_mototaxi_traffic_commuters_manual_v248.png",
+      "phash_hamming_distance": 0,
+      "review": "Same image was already in the accepted parent ledger. No new copy or count."
+    },
+    {
+      "title": "File:Hanoi street scene- motorbikes (22522817795).jpg",
+      "page_id": 45047740,
+      "license": "CC BY-SA 2.0",
+      "disposition": "already_accepted_exact_phash_duplicate",
+      "matching_accepted_path": "commons_vietnam/Hanoi_street_commuters_leopard_polkadot_manual_v245.png",
+      "phash_hamming_distance": 0,
+      "review": "Same image was already in the accepted parent ledger. No new copy or count."
+    },
+    {
+      "title": "File:Vietnam 08 - 02 - taking the motos (3166748771).jpg",
+      "page_id": 23467066,
+      "license": "CC BY 2.0",
+      "disposition": "already_accepted_exact_phash_duplicate",
+      "matching_accepted_path": "commons_vietnam/Saigon_taking_the_motos_pair_manual_v204.png",
+      "phash_hamming_distance": 0,
+      "review": "Same image was already in the accepted parent ledger. No new copy or count."
+    },
+    {
+      "title": "File:Vietnam 08 - 01 - taking the motos (3166745807).jpg",
+      "page_id": 23467070,
+      "license": "CC BY 2.0",
+      "disposition": "already_accepted_exact_phash_duplicate",
+      "matching_accepted_path": "commons_vietnam/Hanoi_HangBong_moto_pillion_manual_v207.png",
+      "phash_hamming_distance": 0,
+      "review": "Same image was already in the accepted parent ledger. No new copy or count."
+    },
+    {
+      "title": "File:A Vietnamese Woman Flashes a Peace Sign at Secretary Kerry as He Walks Through the Streets of Ho Chi Minh City (27200985191).jpg",
+      "page_id": 49057126,
+      "license": "Public domain",
+      "disposition": "already_accepted_exact_phash_duplicate",
+      "matching_accepted_path": "commons_vietnam/HCMC_mother_daughter_peacesign_scooter_manual_v249.png",
+      "phash_hamming_distance": 0,
+      "review": "Same image was already in the accepted parent ledger. No new copy or count."
+    },
+    {
+      "title": "File:DGJ 0430 - Room for another one! (3348134314).jpg",
+      "page_id": 66993736,
+      "license": "CC BY-SA 2.0",
+      "disposition": "already_accepted_exact_phash_duplicate",
+      "matching_accepted_path": "commons_vietnam/Saigon_family_four_motorcycle_cub_commuters_manual_v249.png",
+      "phash_hamming_distance": 0,
+      "review": "Same image was already in the accepted parent ledger. No new copy or count."
+    },
+    {
+      "title": "File:Many mopeds and scooters in Vietnam.jpg",
+      "page_id": 28984479,
+      "license": "CC BY-SA 3.0",
+      "disposition": "already_accepted_exact_phash_duplicate",
+      "matching_accepted_path": "commons_vietnam/Saigon_rain_poncho_commuters_manual_v226.png",
+      "phash_hamming_distance": 0,
+      "review": "Same image was already in the accepted parent ledger. No new copy or count."
+    },
+    {
+      "title": "File:Motorbike in Hanoi.jpg",
+      "page_id": 5627569,
+      "license": "CC BY 2.0",
+      "disposition": "already_accepted_exact_phash_duplicate",
+      "matching_accepted_path": "commons_vietnam/Hanoi_boulevard_stopped_women_commuters_manual_v257.png",
+      "phash_hamming_distance": 0,
+      "review": "Same image was already in the accepted parent ledger. No new copy or count."
+    },
+    {
+      "title": "File:Vietnamese Motorbike Riders Pause as Secretary Kerry Crosses Street (11372986094).jpg",
+      "page_id": 31601709,
+      "license": "Public domain",
+      "disposition": "already_accepted_exact_phash_duplicate",
+      "matching_accepted_path": "commons_vietnam/Hanoi_Kerry_crossing_motorbikes_manual_v246.png",
+      "phash_hamming_distance": 0,
+      "review": "Same image was already in the accepted parent ledger. No new copy or count."
+    }
+  ]
+}
