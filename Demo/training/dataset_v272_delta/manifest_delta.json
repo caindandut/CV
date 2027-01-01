@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v272_delta",
+  "base_head": "e77ee20975b5a9e8c1c5dc84b5c1eff2bba1dea1",
+  "accepted_images_added": 1,
+  "pending_images_added": 0,
+  "excluded_source_candidates": 3,
+  "items": [
+    {
+      "image": "train/images/commons_vietnam__Hanoi_oldquarter_unhelmeted_rider_v272.jpg",
+      "label": "train/labels/commons_vietnam__Hanoi_oldquarter_unhelmeted_rider_v272.txt",
+      "source_metadata": "source_metadata/commons_204483331.json",
+      "review_status": "accepted_clean",
+      "split": "train",
+      "sha256": "f7829023b4ab622ed49fc235e18d5cb72e5b30b144fbcd6df9f1c017b8ae3a59",
+      "label_sha256": "10a472ad360fe05a304a2c2b920728fcde340890d505c9c2cdb361a053533ebb",
+      "source_file_sha256": "c880bc76289b414e9363d0f90920992cbcff4363df5ec1612ab6974f91b6d25f",
+      "bounding_box_counts": {
+        "0": 1,
+        "1": 0,
+        "2": 1
+      },
+      "source_file_page_id": 204483331,
+      "width": 800,
+      "height": 1461,
+      "phash": "b54152734bacac9e",
+      "group": "group_shankar_hanoi_2016",
+      "source": "commons-page-id:204483331",
+      "labels": [
+        [
+          0,
+          0.434375,
+          0.656,
+          0.75625,
+          0.664
+        ],
+        [
+          2,
+          0.453125,
+          0.393,
+          0.64375,
+          0.698
+        ]
+      ]
+    }
+  ]
+}

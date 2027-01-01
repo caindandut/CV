@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v272_delta",
+  "verification_date": "2027-01-01",
+  "base_head": "e77ee20975b5a9e8c1c5dc84b5c1eff2bba1dea1",
+  "accepted_clean_images_before": 1326,
+  "accepted_clean_images_added": 1,
+  "accepted_clean_images_after": 1327,
+  "pending_review_images": 25,
+  "pending_counted_toward_goal": false,
+  "goal_images": 5000,
+  "remaining_to_goal": 3673,
+  "split_counts_after": {
+    "train": 1028,
+    "validation": 231,
+    "test_locked": 68
+  },
+  "new_batch_class_box_counts": {
+    "0": 1,
+    "1": 0,
+    "2": 1
+  },
+  "test_split_ids_changed": false,
+  "source_split_leakage_check": "Commons page ID 204483331, title and author shankar s. are absent from the 2,483-row parent manifest and attribution ledger. The source is a separate Hanoi Old Quarter image; it is grouped as group_shankar_hanoi_2016 in train. No source page or same-scene crop was found in the parent.",
+  "duplicate_check": "The source page ID and title were absent from the parent ledger. Final crop pHash b54152734bacac9e; nearest parent row commons_vietnam/Hanoi_TaHien_parked_scooter_manual_v220.png has Hamming distance 20/64, above the <=6 duplicate cutoff. Distance from the dataset_v271 accepted derivative is 26/64.",
+  "label_geometry_check": "The 800x1461 derivative has separate boxes for one visible scooter and its seated rider. The rider is viewed from behind with uncovered hair and no helmet visible. The motorcycle box follows the visible body, wheels and controls; the rider box follows the visible head, torso, arms and legs. No class-1 rider is visible in the selected crop.",
+  "visual_review": "The 1,024x768 original, crop and rendered overlay were visually inspected. One dominant seated rider on a scooter is clearly labelable. Tiny distant road traffic and parked motorcycles outside the selected crop are too small for reliable individual boxes.",
+  "license": "shankar s., Wikimedia Commons page 204483331, CC BY 2.0. Crop/resize/JPEG changes are recorded in source metadata and attribution. Derivative and annotations are distributed under CC BY 2.0.",
+  "class_box_total_counts": "Cumulative totals from the prior progress record change from 2,538/1,531/662 to 2,539/1,531/663; this delta adds one class-0 box, zero class-1 boxes and one class-2 box."
+}

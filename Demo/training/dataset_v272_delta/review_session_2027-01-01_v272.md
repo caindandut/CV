@@ -1,0 +1,3 @@
+# Review session — dataset_v272_delta
+
+Parent main was `e77ee20975b5a9e8c1c5dc84b5c1eff2bba1dea1`. The accepted source is shankar s.’s 28 October 2016 photograph from Hàng Bạc Street in Hanoi, Commons page ID 204483331, licensed CC BY 2.0. The full original, final crop, and YOLO overlay were inspected. The crop shows one seated rider at the controls with uncovered hair and no helmet visible, boxed separately from the motorcycle as classes 2 and 0. Small distant traffic and parked scooters were not individually labelable in the crop. The pHash nearest parent distance is 20/64, above the <=6 duplicate threshold. The source uses a new train-only grouping. Test IDs remain unchanged.

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "audit_date": "2027-01-01",
+  "based_on_main_head": "e77ee20975b5a9e8c1c5dc84b5c1eff2bba1dea1",
+  "duplicate_method": "DCT pHash: grayscale image resized to 32x32, 8x8 low-frequency DCT, median threshold excluding DC; Hamming distance <=6 treated as duplicate/near-duplicate. Source page ID, title, author and original-source identity were also checked.",
+  "parent_manifest_rows": 2483,
+  "candidates": [
+    {
+      "page_id": 116548038,
+      "title": "A White Motorcycle on the street.jpg",
+      "decision": "source_already_in_parent_ledger",
+      "reason": "Commons page and title are already present in the parent accepted manifest/attribution ledger; not recopied."
+    },
+    {
+      "page_id": 98859175,
+      "title": "Virinoj-motorciklistoj en Nha Trang 01.jpg",
+      "decision": "excluded_for_labelability",
+      "reason": "Foreground and background riders overlap in traffic; a crop still leaves multiple rider/motorcycle extents unreliable."
+    },
+    {
+      "page_id": 80522817,
+      "title": "Man on Motorbike - Lang Son - Vietnam (48142923111).jpg",
+      "decision": "excluded_for_labelability",
+      "reason": "The foreground is a selfie/close-up of a person; no motorcycle is visible with that person. The small background rider is not reliably boxable."
+    },
+    {
+      "page_id": 204483331,
+      "title": "Motorcycles on a street in the Hanoi old quarter (31308429072).jpg",
+      "decision": "accepted_clean",
+      "split": "train",
+      "new_boxes": {
+        "0": 1,
+        "1": 0,
+        "2": 1
+      },
+      "phash": "b54152734bacac9e",
+      "nearest_parent_hamming_distance": 20,
+      "nearest_parent_id": "commons_vietnam/Hanoi_TaHien_parked_scooter_manual_v220.png"
+    }
+  ],
+  "disposition_counts": {
+    "accepted": 1,
+    "already_reviewed_or_duplicate": 1,
+    "excluded_for_labelability": 2
+  }
+}
