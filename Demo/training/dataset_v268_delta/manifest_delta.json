@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v268_delta",
+  "base_head": "1c8b09f4748ddfe145891c899d0f9756bcde95d4",
+  "accepted_images_added": 1,
+  "pending_images_added": 0,
+  "excluded_candidates": 5,
+  "items": [
+    {
+      "image": "train/images/commons_vietnam__vu_pham_ham_nohelmet_passengers_manual_v268.jpg",
+      "label": "train/labels/commons_vietnam__vu_pham_ham_nohelmet_passengers_manual_v268.txt",
+      "source_metadata": "source_metadata/commons_184059845.json",
+      "review_status": "accepted_clean",
+      "split": "train",
+      "sha256": "a2631ce5b4b5f7ee083f925c50a514638aba25ebeb38023736450b150280f02b",
+      "label_sha256": "a1e117c176b7ebf7d3fbeadfc6fed773ac0c24cddfca2a7f498529dd2b47b619",
+      "source_file_sha256": "fc04bb8b7fed202c66c9e1de3fa60666fd14c10f1c7c34e470a7b17fd8995092",
+      "bounding_box_counts": {
+        "0": 1,
+        "1": 0,
+        "2": 2
+      },
+      "source_file_page_id": 184059845,
+      "width": 960,
+      "height": 1280,
+      "phash": "492b2b468685f1fb"
+    }
+  ]
+}

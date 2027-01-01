@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v268_delta",
+  "created_at": "2027-01-01T05:39:11Z",
+  "parent_main_head": "1c8b09f4748ddfe145891c899d0f9756bcde95d4",
+  "parent_progress": "Demo/training/cloud_handoff/progress_5000.json",
+  "counts": {
+    "goal_images": 5000,
+    "accepted_clean_images": 1323,
+    "pending_review_images": 25,
+    "pending_counted_toward_goal": false,
+    "remaining_to_goal": 3677,
+    "train": 1024,
+    "validation": 231,
+    "test_locked": 68
+  },
+  "newly_accepted": 1,
+  "locked_test_unchanged": true,
+  "accepted_manifest_delta": "manifest_delta.json",
+  "verification": "verification_delta.json",
+  "evidence": [
+    "review_evidence/overlay_v268.jpg"
+  ]
+}

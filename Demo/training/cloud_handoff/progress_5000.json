@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-02",
+  "as_of": "2027-01-01",
   "goal_images": 5000,
-  "accepted_clean_images": 1322,
-  "remaining_to_goal": 3678,
+  "accepted_clean_images": 1323,
+  "remaining_to_goal": 3677,
   "pending_review_images": 25,
-  "snapshot": "dataset_v267_delta (review-only over main 1913e9c571a5ff162911b16f4aac6e973875b080; pointer corrected on main 9eaf4059e76d7a4ddb46d78b962462c8d3201bfe)",
+  "snapshot": "dataset_v268_delta (verified +1 over main 1c8b09f4748ddfe145891c899d0f9756bcde95d4; dataset_v267_delta was review-only)",
   "accepted_split_counts": {
-    "train": 1023,
+    "train": 1024,
     "validation": 231,
     "test_locked": 68
   },
-  "newly_accepted_this_batch": 0,
+  "newly_accepted_this_batch": 1,
   "new_batch_class_box_counts": {
-    "0": 0,
+    "0": 1,
     "1": 0,
-    "2": 0
+    "2": 2
   },
   "total_class_box_counts": {
-    "0": 2531,
+    "0": 2532,
     "1": 1529,
-    "2": 658
+    "2": 660
   },
   "original_dataset_unchanged": true,
   "test_split_locked": true,
   "pending_counts_toward_goal": false,
-  "verification_report": "../dataset_v267_delta/verification_delta.json",
+  "verification_report": "../dataset_v268_delta/verification_delta.json",
   "notes": [
     "Counts are individually reviewed images, not boxes; duplicate and pending rows do not count.",
     "dataset_v203 audited all 1,492 pending DataSet2 items: 335 unique canonical frames accepted (279 train, 56 val), 1,132 redundant variants excluded, 25 items held pending in group_0000 to maintain test lock.",
@@ -99,7 +99,9 @@
     "dataset_v265_delta screened 10 Commons candidates: 7 exact duplicates already accepted and 3 excluded for insufficient labelability. Added 0 images/labels; 1,322 accepted, 25 pending, 3,678 remaining; test locked at 68. See review_session_2026-12-02_v265.md and dataset_v265_delta/verification_delta.json.",
     "Integrity follow-up: independent checksum verification found that v265 manifest values still needed correction; checksums are now regenerated with Python hashlib from exact stored UTF-8 file contents. Dataset files, labels, counts, and splits remain unchanged.",
     "dataset_v266_delta screened seven additional Commons candidates. Four were previously reviewed source identities/accepted images and three were excluded for poor labelability; no new image or label was added. Accepted total stays at 1,322, pending at 25, train 1,023, validation 231, locked test 68. See review_session_2026-12-02_v266.md and dataset_v266_delta/verification_report.md.",
-    "dataset_v267_delta screened 13 Commons candidates: 10 were previously recorded sources or pHash duplicates/near-duplicates (Hamming <=6), and 3 were unlabelable. No image or label added; counts remain 1,322 accepted, 25 pending, 3,678 remaining; splits train 1,023, validation 231, locked test 68. See review_session_2026-12-02_v267.md and dataset_v267_delta/verification_report.md."
+    "dataset_v267_delta screened 13 Commons candidates: 10 were previously recorded sources or pHash duplicates/near-duplicates (Hamming <=6), and 3 were unlabelable. No image or label added; counts remain 1,322 accepted, 25 pending, 3,678 remaining; splits train 1,023, validation 231, locked test 68. See review_session_2026-12-02_v267.md and dataset_v267_delta/verification_report.md.",
+    "dataset_v268_delta: one manually reviewed Commons image was added to train; 25 pending rows remain excluded from the accepted total; the locked test split and IDs are unchanged.",
+    "dataset_v268 class-box aggregate values carry forward historical totals that were not fully reconciled; this batch independently verifies 1 class-0 box, 0 class-1 boxes, and 2 class-2 boxes."
   ],
   "latest_review_session": {
     "report": "review_session_2026-12-02_v267.md",

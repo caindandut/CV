@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "snapshot": "dataset_v268_delta",
+  "verification_date": "2027-01-01",
+  "base_head": "1c8b09f4748ddfe145891c899d0f9756bcde95d4",
+  "accepted_clean_images_before": 1322,
+  "accepted_clean_images_added": 1,
+  "accepted_clean_images_after": 1323,
+  "pending_review_images": 25,
+  "pending_counted_toward_goal": false,
+  "goal_images": 5000,
+  "remaining_to_goal": 3677,
+  "split_counts_after": {
+    "train": 1024,
+    "validation": 231,
+    "test_locked": 68
+  },
+  "new_batch_class_box_counts": {
+    "0": 1,
+    "1": 0,
+    "2": 2
+  },
+  "test_split_ids_changed": false,
+  "source_split_leakage_check": "No split IDs changed. The new Commons page ID 184059845 was absent from the parent attribution ledger; the derivative pHash nearest distance was 18 across 2,483 parent manifest rows, above the <=6 duplicate cutoff. The image is assigned to train.",
+  "label_geometry_check": "Saved derivative is 960x1280. Manual class-0 scooter box and two separate class-2 seated-rider boxes follow visible boundaries; the scooter is clipped at the right frame border and the box is clipped there. No ambiguous pedestrian box was added.",
+  "visual_review": "The full original was inspected after EXIF orientation normalization and the rider region was inspected in a detail crop; the derivative and its overlay were inspected. Both visible riders appear without helmets.",
+  "license": "Hoàng Đức Xuyên T59, Wikimedia Commons page 184059845, CC BY-SA 4.0. Derivative resized/orientation-normalized and labels added; attribution and license recorded in ATTRIBUTION.md and source_metadata/commons_184059845.json.",
+  "class_box_total_counts": "Historical totals carried from prior progress remain unreconciled; this delta independently adds 1 class-0, 0 class-1 and 2 class-2 boxes."
+}

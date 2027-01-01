@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "audit_date": "2027-01-01",
+  "based_on_main_head": "1c8b09f4748ddfe145891c899d0f9756bcde95d4",
+  "duplicate_method": "Commons page identity/title plus project grayscale 32x32 DCT pHash; Hamming distance <= 6 is excluded as duplicate/near-duplicate.",
+  "checked_parent_manifest": "Demo/training/dataset_v261/manifest.json (2,483 rows); source page IDs and attribution records also checked.",
+  "checked_parent_attribution": "Demo/training/dataset_v261/attribution.json (573 records); source page ID 184059845 was absent.",
+  "summary": {
+    "candidates_screened": 6,
+    "accepted_new": 1,
+    "already_reviewed_or_duplicate": 1,
+    "excluded_for_labelability": 4
+  },
+  "candidates": [
+    {
+      "title": "File:Brisk morning of Vũ Phạm Hàm Street 15-02-2026 E2.jpg",
+      "page_id": 184059845,
+      "url": "https://commons.wikimedia.org/wiki/File:Brisk_morning_of_V%C5%A9_Ph%E1%BA%A1m_H%C3%A0m_Street_15-02-2026_E2.jpg",
+      "source_sha256": "fc04bb8b7fed202c66c9e1de3fa60666fd14c10f1c7c34e470a7b17fd8995092",
+      "license": "CC BY-SA 4.0",
+      "disposition": "accepted_clean",
+      "review": "Full original inspected after EXIF orientation normalization. One identifiable scooter and two seated riders are visible at the right edge; both riders appear without helmets. The scooter is partly clipped by the right image boundary, so its box is clipped to the visible image edge. Separate rider boxes are clear. Added to train."
+    },
+    {
+      "title": "File:Saigon traffic-oVbn3HeLDA0.webm",
+      "author": "Karel Bilek",
+      "license": "CC BY-SA 4.0",
+      "disposition": "excluded_for_labelability",
+      "review": "47 one-second frames extracted from the 47-second 1920x1080 video and reviewed in a contact sheet; traffic overlap and occlusion prevent clean separate motorcycle/rider boxes."
+    },
+    {
+      "title": "File:A street in Đông Anh Commune.jpg",
+      "disposition": "excluded_near_duplicate",
+      "matching_accepted_path": "dataset_v215",
+      "min_phash_hamming_distance": 4,
+      "review": "pHash distance 4 is within the project's <=6 duplicate exclusion threshold."
+    },
+    {
+      "title": "File:Crossroad in Hanoi.jpg",
+      "disposition": "excluded_for_labelability",
+      "review": "Visually inspected; crowded crossing and overlapping bikes do not provide reliable separate boundaries."
+    },
+    {
+      "title": "File:A typical street in the Hanoi old quarter (31308428282).jpg",
+      "disposition": "excluded_for_labelability",
+      "review": "Visually inspected; parked motorcycles and street clutter make vehicle boundaries ambiguous."
+    },
+    {
+      "title": "File:At the junction of Trần Kim Xuyến and Vũ Phạm Hàm 03-02-2026 E3.jpg",
+      "author": "Gispenni",
+      "license": "CC BY-SA 4.0",
+      "disposition": "excluded_for_labelability",
+      "review": "Visually inspected; dense traffic and overlapping motorcycle boundaries."
+    }
+  ]
+}
